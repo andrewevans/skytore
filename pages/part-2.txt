@@ -24,7 +24,7 @@ I ordered the classic and took a seat near the front. I added my coin to my wall
 
 $G
 
-"Dude, check this out!" I began to hand Francis the card before he was even halfway to our table.
+"Dude, check this out!" I began to hand Francis the card as he sat.
 
 "$G!" he said. "$G's coming to town. I heard about this on that garbage radio."
 
@@ -42,9 +42,9 @@ $G
 
 I needed to get as much work done as possible before then to ensure meeting my deadline. Rose Garden had to be a loosely stitched prototype by the morrow or the investors would second-guess my ability to deliver in a timely fashion.
 
-Most of the necessary game mechanics were in place for a very rudimentary version. I tied into various maps for landmarks and business locations, public tax documents for revenues, census data for population density, police reports for criminal activity, $four for the motherload of human traffic stats, and a handful of manual entries for things that lacked mineable data.
+Most of the necessary game mechanics were in place for a very rudimentary version. I tied into various maps for landmarks and business locations, public tax documents for revenues, census data for population density, police reports for criminal activity, $four for the firehose of human traffic stats, and a handful of manual entries for things that lacked mineable data.
 
-For a game like this, it wasn't always clear what to set certain constants to, like how many beacons a player starts with to lay claim to areas or how much reputation a player earns, but these were all adjustable once our beta group began playing the game and churning through the algorithms. Some aspects were simple, like less crime meant more points. Other aspects were very subjective, like what more churches should earn an area or whether more bars was a good thing. It was clearly skewed to my personal beliefs, but all of that was adjustable once we saw it in action.
+For a game like this, it wasn't always clear what to set certain constants to, like how many beacons a player starts with to lay claim to areas or how much reputation a player earns, but these were all adjustable once the beta group began playing the game and churning through the algorithms. Some aspects were simple, like less crime meant more points. Other aspects were very subjective, like what more churches should earn an area or whether more bars was a good thing. It was clearly skewed to my personal beliefs, but all of that was adjustable once we saw it in action.
 
 Players could place their beacons near locations that they thought would become successful. Beacons could span any chosen distance for any chosen amount of time. The more precise the beacon, the heavier the reward.
 
@@ -150,7 +150,7 @@ After their greetings we focus back on the show. I waited a few minutes to ask h
 
 She keeps her gaze on him as she answers. "$four, dummy."
 
-"Ahahaha," Francis chuckles again, as if he is a wind-up toy with two lines.
+"Ahahaha," Francis chuckles again, as if he is a wind-up doll with two lines.
 
 "Let's get another round," I suggest. Everyone was on board.
 
