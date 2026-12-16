@@ -587,7 +587,7 @@ const skvtoReader = {
       newBlock.classList.add("webdinged")
       if (innerCount * 15 + outerCount * 15 <= innerHTML.length) {
         innerCount++
-        this.intervalId = setTimeout(doInnerThing, 0, newBlock, innerHTML)
+        this.intervalId = setTimeout(doInnerThing, 5, newBlock, innerHTML)
       } else {
         newBlock.innerHTML = innerHTML
         newBlock.classList.remove("webdinged")
