@@ -10,7 +10,7 @@ A few steps out of $capital headquarters I realized how much sweat had built up 
 
 *
 
-"We at $capital," the parcel began. "Are excited to inform you that Rose Garden will continue to be funded for the allotted time with our next series of funding STOP"
+"We at $capital," the overnight parcel began. "Are excited to inform you that Rose Garden will continue to be funded for the allotted time with our next series of funding STOP"
 
 "That's how I do it!" I shouted on my porch. "I win! I always win!"
 
@@ -26,7 +26,7 @@ I walked back inside with my fist clenched in victory. Karl walked out of his ro
 
 We gathered in the war room on my house's freshly built second story. Its glass walls didn't match the rest of the structure's craftsman decor at all, but it let in the sunshine. The celebration was only minutes long. My framed Jessica Rabbit drawing and server equipment caught some strays from all of us shotgunning beers. Then I got back to work.
 
-Most of the heavy lifting had already been done. Beacons would pop up all around the map from the hundreds of bots pretending to play. I could artificially feed in a park here, destroy a library there, delete some crime across town, or create dozens of check-ins at a nearby historical site.
+Most of the heavy lifting had already been done. Beacons would pop up all around the map from the hundreds of bots pretending to play. I could artificially feed in a park here, destroy a library there, delete some crime across town, or create dozens of beacons at a nearby historical site.
 
 There was still one enormous missing thread to this gamified social quilt: how does it all end? Or at least, what is the point of playing? I needed my social experts.
 
@@ -58,7 +58,7 @@ She showed me her open palms. "I asked you for the research you had done. And yo
 
 "Well shit I'm sorry," I said. "I was celebrating. What are you, the morality police?"
 
-"No," she said in a stern voice as she slammed her hand against the table. She stood up and crooked her head. "I am not the morality police. You are. This whole game you've created is. It's fucking ridiculous. Building a karaoke bar gains you 4 points when a preschool earns you 1?"
+"No," she said in a stern voice as she slammed her hand against the wobbly table. She stood up and crooked her head. "I am not the morality police. You are. This whole game you've created is. It's fucking ridiculous. Building a karaoke bar gains you 4 points when a preschool earns you 1?"
 
 "I'm working out the kinks," I said as I looked around at the people staring at us. "And I'm paying you to adjust this stuff. Sit down."
 
@@ -166,9 +166,7 @@ The red can empty beers had piled up. The lines of powdered residue on the table
 
 "What is Game Theory exactly?" Raiden asked $C in a slurred, drunken, but polite tone. The three of us were sitting lounged back in our chairs smoking spliffs in defeat as $C sat surprisingly stoked and leaned forward.
 
-"Well," she said, trying to hide her own drunken druggedness. "We're all boundedly rational agents with infinite choices. But I get to--" She stops herself mid-sentence with a finger over her lips. "It needs balance, first of all," she said as she raised the same finger in the air. "And... and you guys sucked at this game."
-
-"And since Silly won, I don't have to teach you any moves and you have to give me a tour."
+"Well," she said, trying to hide her own drunken druggedness. "We're all boundedly rational agents with infinite choices. But I get to--" She stops herself mid-sentence with a finger over her lips. "And... and you guys sucked at this game. And since Silly won, I don't have to teach you any moves and you have to give me a tour."
 
 "Of the house?" I asked.
 
@@ -200,7 +198,6 @@ She was on to me just like I was on to her. She was good at that. But I was so f
 
 "That's right."
 
-"And that's also when $four added its recommendation feature, right?" I asked.
 "And then $four added its recommendation feature, right?" I asked.
 
 "Soon after, yes," she said. "I'm pretty much in charge of that. I spearheaded that initiative."
@@ -263,7 +260,7 @@ We cheersed and both nearly fell off of the roof right after our glasses collide
 
 "It's -- AHH! -- AHH!" Francis' voice went instantly from coherent to a female werewolf's howl. From my view, it looked like he was adhered to the edge of the roof by his waist, no, his stomach. He was batting at the rooftop, looking for mercy. After a few seconds of that, he finally slipped over the edge as it appeared he had intended to do.
 
-I took the last step off the tree and ran over to where he toppled. "Good grief! Are you okay?" I asked him as he laid in the dirt on the side of the house.
+I took the last step off the tree and ran over to where he toppled. "Good grief! Are you okay?" I asked him as he laid in the dirt as the dust was still settling.
 
 "It's over. It's just over," he said in a breathless voice. "It's good now."
 
