@@ -10,7 +10,7 @@
 
 She points up. "Meteors in the sky all the time?" A handful of meteor streaks scored the afternoon sky, which became a normal occurrence.
 
-I told Britten about the incident with $C, and I could tell she had begun to lose faith.
+I told Britten about the incident with $Caresse, and I could tell she had begun to lose faith.
 
 Francis called just as I was about the check in.
 
@@ -33,7 +33,7 @@ I raced home to meet Francis leaning on the picket fence in the front yard, dang
 
 "Thank you thank you!" I gave him a pat on the back and quickly walked inside. I thought about consoling him, but there were more important things at hand.
 
-If I couldn’t get to $C, Francis could still get to Melody. She was my next lead, which meant Francis was. She trusted him. She should. He was an honest person. But he trusted me.
+If I couldn’t get to $Caresse, Francis could still get to Melody. She was my next lead, which meant Francis was. She trusted him. She should. He was an honest person. But he trusted me.
 
 *
 
@@ -57,7 +57,7 @@ When the algorithm’s predictions were wrong, it would loop through countless d
 
 "Yes you have it and it's ready! That's what you're going to tell me, right?" Britten lit up with the falsest glee I had ever seen.
 
->check-in $AX
+>check-in $andirk
 @ The Valley
 
 >check-in bri10
@@ -121,7 +121,7 @@ I looked behind her to see who her backup was. It was Francis. His state was col
 
 The door bell rang again. And again. And again. I put my hand over the bell to stop the ringing. Melody pressed her freezing ice-cold hand against mine to force me to ring it.
 
-When I woke, it was still night. And there was a storm. My phone was ringing. By the time I went to answer it, the call had ended. It was $C.
+When I woke, it was still night. And there was a storm. My phone was ringing. By the time I went to answer it, the call had ended. It was $Caresse.
 
 *
 
@@ -131,7 +131,7 @@ I sat on the broken hitching rail near where that puddle might have been to the 
 
 While I lit my spliff, a hand was placed on my shoulder from behind followed by, "Hi don't take your phone out."
 
-$C leaned against the post.
+$Caresse leaned against the post.
 
 "I don’t," I said. She sounded serious.
 

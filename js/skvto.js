@@ -10,10 +10,10 @@ const skvtoData = {
     [/\$vourmeme/gm, "\\Vourmeme"], // Vourmeme
     [/\$vourcam/gm, "\\Vourcam"], // Vourcam
     [/\$capital/gm, "Capital"],
-    [/\$AX/gm, "andirk"], // enderk
-    [/\$A/gm, "Ander"], // Ender
-    [/\$CX/gm, "caressival"], // celestival
-    [/\$C/gm, "Caresse"], // Celeste
+    [/\$andirk/gm, "andirk"], // enderk
+    [/\$Ander/gm, "Ander"], // Ender
+    [/\$caressival/gm, "caressival"], // celestival
+    [/\$Caresse/gm, "Caresse"], // Celeste
     [/\$G/gm, "4élix"],
   ]),
   markdown: {
