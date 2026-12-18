@@ -32,7 +32,7 @@ There was still one enormous missing thread to this gamified social quilt: how d
 
 *
 
->check-in $AX $
+>check-in $andirk $
 @ The Valley
 
 >check-in bri10 $
@@ -62,7 +62,7 @@ She showed me her open palms. "I asked you for the research you had done. And yo
 
 "I'm working out the kinks," I said as I looked around at the people staring at us. "And I'm paying you to adjust this stuff. Sit down."
 
-She raised her chin in defiance. "I will work with you," she said. "But I will tell you right now that you had better start getting serious, because what I see so far is a game of placing bets on what $A thinks is fun. And maybe build a school for kicks."
+She raised her chin in defiance. "I will work with you," she said. "But I will tell you right now that you had better start getting serious, because what I see so far is a game of placing bets on what $Ander thinks is fun. And maybe build a school for kicks."
 
 "I'll call you," I said, tired of the conversation.
 
@@ -72,14 +72,14 @@ Right before she got into the buggy whip that pulled up, she looked at me and pu
 
 *
 
-I hadn't seen $C for some while. Neither of us were even reaching out to one another. But then I hit *the* snag. I couldn't figure out how $vour suggested a person's next movement. $vour would crunch the data it had in such a way that it would very accurately tell you where you *should* go next. It was clear that it had something to do with your friends and your geolocation, but how did it know that I could meet someone at a nearby park when they weren't even there... yet?
+I hadn't seen $Caresse for some while. Neither of us were even reaching out to one another. But then I hit *the* snag. I couldn't figure out how $vour suggested a person's next movement. $vour would crunch the data it had in such a way that it would very accurately tell you where you *should* go next. It was clear that it had something to do with your friends and your geolocation, but how did it know that I could meet someone at a nearby park when they weren't even there... yet?
 
 After some back and forths, we decided to meet at a joint that was hip enough to earn a player a handful of points if they had a beacon nearby.
 
->check-in $CX $
+>check-in $caressival $
 @ Lucky Charm
 
->check-in $AX $
+>check-in $andirk $
 @ Lucky Charm
 
 "So, tell me, how do you track future movements?" I asked her bluntly after some bites and a small drink that was kind of gross. "This drink is gross."
@@ -112,10 +112,10 @@ She burst into laughter nearly falling out of her seat. She set her drink down a
 
 We went down the road to a bar that served old world wines with an indoor court for throwing giant dice. Part of the fun was watching the patrons invent their own games on the fly since throwing giant dice had no set rules.
 
->check-in $CX $
+>check-in $caressival $
 @ Giant Dice
 
->check-in $AX $
+>check-in $andirk $
 @ Giant Dice
 
 "Because!" she said. "It's just fun. I can't see the future. Why do you care so much anyways?"
@@ -146,7 +146,7 @@ The walk took a while, but we eventually made it through the mildest of drizzlin
 
 "Oh shit I forgot!" I said. We had planned a Risk tournament between Francis, me, and Raiden. Both Francis and Raiden were sitting at a fully set up table of Risk, the game of world domination! They had decided to set up Risk: 1984. "84, very good."
 
-"Hi $C," Francis said, breaking character from his upsetness.
+"Hi $Caresse," Francis said, breaking character from his upsetness.
 
 "Hi Francis!" she said as she clapped in excitement, which I thought was kind of weird.
 
@@ -160,11 +160,11 @@ The walk took a while, but we eventually made it through the mildest of drizzlin
 
 "Of course you do," Raiden said. "You're playing then. You can be red."
 
-$C was leaning against the dance pole in the middle of the parlor with one arm wrapped around it behind her back. She turned toward it and twirled around the pole doing an upside down fly kick trick with ease. When her spinning finished, she looked at me with a smirk and a shrug. She sat down and made herself at home as if I had already agreed that I wanted to play Risk, and play Risk with her involved. She put her coat over her seat and looked at me, waiting for me to sit. I cracked my neck and threw my coat on the hook and said, "Alright, let's do this. And if I win, you have to teach me that move."
+$Caresse was leaning against the dance pole in the middle of the parlor with one arm wrapped around it behind her back. She turned toward it and twirled around the pole doing an upside down fly kick trick with ease. When her spinning finished, she looked at me with a smirk and a shrug. She sat down and made herself at home as if I had already agreed that I wanted to play Risk, and play Risk with her involved. She put her coat over her seat and looked at me, waiting for me to sit. I cracked my neck and threw my coat on the hook and said, "Alright, let's do this. And if I win, you have to teach me that move."
 
 The red can empty beers had piled up. The lines of powdered residue on the table were so obvious a blind man could see it. She had won. There was no contest. Raiden in a distant second.
 
-"What is Game Theory exactly?" Raiden asked $C in a slurred, drunken, but polite tone. The three of us were sitting lounged back in our chairs smoking spliffs in defeat as $C sat surprisingly stoked and leaned forward.
+"What is Game Theory exactly?" Raiden asked $Caresse in a slurred, drunken, but polite tone. The three of us were sitting lounged back in our chairs smoking spliffs in defeat as $Caresse sat surprisingly stoked and leaned forward.
 
 "Well," she said, trying to hide her own drunken druggedness. "We're all boundedly rational agents with infinite choices. But I get to--" She stops herself mid-sentence with a finger over her lips. "And... and you guys sucked at this game. And since Silly won, I don't have to teach you any moves and you have to give me a tour."
 
@@ -206,9 +206,9 @@ She was on to me just like I was on to her. She was good at that. But I was so f
 
 "Ouwwww," Raiden muttered as he held his bloody hand along with a bloody crack on the Glass next to him.
 
-"Oh my god he's bleeding," $C said.
+"Oh my god he's bleeding," $Caresse said.
 
-The night wrapped up quickly after that, with all of us bandaging Raiden's hand and hailing a ride for $C. I had learned two things that night: one, that she was a dangerous Risk player, and, two, that she was in charge of $vour's recommendation engine. I was on the right track, but I had yet to get any details that I could emulate. There was a lot of thinking to do, so Francis and I headed to the roof.
+The night wrapped up quickly after that, with all of us bandaging Raiden's hand and hailing a ride for $Caresse. I had learned two things that night: one, that she was a dangerous Risk player, and, two, that she was in charge of $vour's recommendation engine. I was on the right track, but I had yet to get any details that I could emulate. There was a lot of thinking to do, so Francis and I headed to the roof.
 
 "But how does a computer beat the best human player at chess?" Francis asked.
 
@@ -273,7 +273,7 @@ He was okay, though, probably.
 I hobbled through the empty funeral parlor toward an open coffin. It looked comfortable. The gaslight around the room being the only light, off the inside of the casket's cushioned lid I could see the flickering shadow of the body inside. I walked closer, my limp and weak legs slowed my progress. I could see the tailored tuxedo and his dirty shoes. He had a book, a short story, on his chest that he held calmly. His last possession. And his face, it was me. Like standing in front of a mirror I brushed the hair from my face, and then from his. Then I saw as him, through his eyes as I laid in that coffin. The man standing above me was me. His hair grey, his beard unkempt. His lips twitched to hide back his tears. An old man, filled with regret. The crypt closed.
 *
 
->check-in $AX $
+>check-in $andirk $
 @ The Valley
 
 >check-in bri10 $
@@ -307,7 +307,7 @@ We stood in front of the bay windows overlooking The Bay smoking our half cigars
 
 "The carnival might be canceled, they said." Karl said.
 
-"$C said it was still on. We're meeting them there tonite. There's a lot more dangerous things at a carnival than meteors."
+"$Caresse said it was still on. We're meeting them there tonite. There's a lot more dangerous things at a carnival than meteors."
 
 "Carneys," he said.
 
@@ -341,9 +341,9 @@ There was buzz about a scary haunted house and a lot of encouragement to swarm t
 
 Goomsense was a new not-yet-illegal synthetic toadstool in pill form. No sick stomach. Exact dosages.
 
-I called $C to double-check our plans.
+I called $Caresse to double-check our plans.
 
-"It's just a carnival, $C, no big deal," I said to her.
+"It's just a carnival, $Caresse, no big deal," I said to her.
 
 "OK. But like we agreed, you stay by my side the whole time, you don't play any of the games, and I'll only talk to you."
 
@@ -355,7 +355,7 @@ She sighed. "See you then."
 
 This textbook carnival freak show was only in town for one night, it had never been there before, and would most likely never legally continue, so we all made a night out of it.
 
-A phone playing a live video shows up in front of my face. It's facing me showing me in a cowboy hat and a girl next to me wearing daisy dukes. It's me and $C on her $vourcam.
+A phone playing a live video shows up in front of my face. It's facing me showing me in a cowboy hat and a girl next to me wearing daisy dukes. It's me and $Caresse on her $vourcam.
 
 "Nice one," I say. I turn around to hug her. Melody is with her. "That looked pretty real."
 
@@ -367,25 +367,25 @@ A phone playing a live video shows up in front of my face. It's facing me showin
 
 "Here comes $G," I say, half amused, trying to pay attention through the Goomsense trickle.
 
->check-in $AX $
+>check-in $andirk $
 @ $G
 
 My phone chimes in my pocket. It says I just checked in to '$G'.
 
-"What the fuck," I say. "$C, why did my phone just check me in to $G?"
+"What the fuck," I say. "$Caresse, why did my phone just check me in to $G?"
 
->check-in $AX $
-@ $CX
+>check-in $andirk $
+@ $caressival
 
-I look at her for an answer. She looks at me like she's surprised. Then my phone chimes again. This time it says I've checked in to '$CX'.
+I look at her for an answer. She looks at me like she's surprised. Then my phone chimes again. This time it says I've checked in to '$caressival'.
 
-"Hahaha dude this app is losing it," I say. "Check it out Francis, I just checked in to $C."
+"Hahaha dude this app is losing it," I say. "Check it out Francis, I just checked in to $Caresse."
 
 "More like checked her out," Francis says. "You wish you checked *in* hahaha."
 
 It chimes again.
 
->check-in $AX
+>check-in $andirk
 @ francix
 
 "It knows who I'm interacting with. Awesome!" I exclaim.
@@ -400,9 +400,9 @@ I think I know what's going on. A clown with a tablet in his hand steps closer t
 
 Karl is playing with the tassels on his coat, clearly much farther along on his Goomsense ingestion than myself.
 
-I walk up to a mother and child and greet them. "Good evening to the both of you. Of you too." Nothing. $C is at my side like a concubine. She nods at the clown to let him know it's OK.
+I walk up to a mother and child and greet them. "Good evening to the both of you. Of you too." Nothing. $Caresse is at my side like a concubine. She nods at the clown to let him know it's OK.
 
-"$C, come onnnn," I say. "Let me in on this. $vour's picking up on my... Oh boy here we go." The psychedelics just kicked in for sure.
+"$Caresse, come onnnn," I say. "Let me in on this. $vour's picking up on my... Oh boy here we go." The psychedelics just kicked in for sure.
 
 Francis comes running up. I didn't know he had walked away or how much time had passed.
 
@@ -410,17 +410,17 @@ Francis comes running up. I didn't know he had walked away or how much time had 
 
 "Yeah tent let's go," I say.
 
-"No!!" $C quickly exclaims. "No hon, let's stay here."
+"No!!" $Caresse quickly exclaims. "No hon, let's stay here."
 
 "Hon?" I say. She had never called me anything like that before and I was kind of sick of her shit. There's a handful of tablet-holding serious clowns walking around, some of them looking at me. This is some sort of experiment, and she wouldn't admit it to me.
 
 "Let's go do tent," I tell Francis. "See you guys later."
 
-"$A," $C says in a whimpy voice. "We had a deal."
+"$Ander," $Caresse says in a whimpy voice. "We had a deal."
 
 "Yeah well being your fucking guinea pig wasn't part of the deal." I walk away with Francis as he's pointing toward a large tent with people wandering around inside.
 
-"No," $C says as she grabs my arm. "I'm going with you."
+"No," $Caresse says as she grabs my arm. "I'm going with you."
 
 "Fine," I say.
 
@@ -434,13 +434,13 @@ I'm pulling my phone out when I notice Francis already has his out giggling at w
 
 "Hahahaha dude where are we?"
 
-My $vourcam shows him without any extras. $C has a tornado-like wind swirling around her. She has a red liquid decorating her hair, even more when her neck turned so.
+My $vourcam shows him without any extras. $Caresse has a tornado-like wind swirling around her. She has a red liquid decorating her hair, even more when her neck turned so.
 
-I mozy away from my friends to enjoy the psychedelics and the $vourcam. It's way more realistic than normal. None of the usual fantasy creatures floating around. Seconds later, $C is again by my side.
+I mozy away from my friends to enjoy the psychedelics and the $vourcam. It's way more realistic than normal. None of the usual fantasy creatures floating around. Seconds later, $Caresse is again by my side.
 
 A girl, clearly drunk, walks up to me with her phone pointed at me. "Haha you're all wet," she says.
 
-"Haha wet's a drug I think." I say to her. $C smiles at her in apology as she rests her head on my shoulder. "This is Goomsense. Let's see what you are."
+"Haha wet's a drug I think." I say to her. $Caresse smiles at her in apology as she rests her head on my shoulder. "This is Goomsense. Let's see what you are."
 
 I point the cam at her. "You're -- oh my god. Not good not good!"
 
@@ -448,7 +448,7 @@ I point the cam at her. "You're -- oh my god. Not good not good!"
 
 My cam stays on her. The clarity of the damage to her head is far too real. Her entire top half is covered in blood, her face bludgeoned and disfigured. There's yellow paint all over her clothes. I see a couple other people distance themselves from her as they look through their cam. Some point and show their friends.
 
-"$C what the fuck!" I scream. "She's done-fer! Oh my god."
+"$Caresse what the fuck!" I scream. "She's done-fer! Oh my god."
 
 She tries to calm me down by rubbing my back. "It's just a game, calm down."
 
@@ -456,7 +456,7 @@ She tries to calm me down by rubbing my back. "It's just a game, calm down."
 
 A clown approaches me and puts his hand on my shoulder and directs me to leave with the other hand. He speaks into his mic. One of the front door clowns turns around.
 
-"We have to go," $C says. "You're making a scene."
+"We have to go," $Caresse says. "You're making a scene."
 
 "Fuck this," I say in defiance. "Fuck that clown!" 
 
@@ -464,15 +464,15 @@ As the door clown approaches me I tell him to come hither with my middle finger.
 
 "You're in on this too!" I say to the clown as he readies his grip on my forearm. I swing my arms to free myself and grab at his face.
 
-"Station!" I hear him yell. Now we're in a prison scuffle. I scratch at the right side of his face. Booyah. I feel the device loosen itself from his ear. I got it. I squeeze it in my palm tight. This bitch fight is over. Another clown bear hugs me from behind. I stop my onslaught and snake move out of his grip. I turn around and see $C with her hands over her mouth, horrified.
+"Station!" I hear him yell. Now we're in a prison scuffle. I scratch at the right side of his face. Booyah. I feel the device loosen itself from his ear. I got it. I squeeze it in my palm tight. This bitch fight is over. Another clown bear hugs me from behind. I stop my onslaught and snake move out of his grip. I turn around and see $Caresse with her hands over her mouth, horrified.
 
-"Let him go he's with me," she pleads. He sees her and points toward the exit. "Oh my god $A what is wrong with you?!"
+"Let him go he's with me," she pleads. He sees her and points toward the exit. "Oh my god $Ander what is wrong with you?!"
 
 The clowns are standing all around me ready to swing, wanting to swing. "Let's go," I tell her. I spit some dust out of my mouth, making sure not to make eye contact with any of them.
 
 She hurries me out of the tent. Karl and Lila are standing outside. "Um, we should go," Karl says.
 
-Lila and $C brace each other as if they've never seen a goomer and a clown battle it out in a circus tent.
+Lila and $Caresse brace each other as if they've never seen a goomer and a clown battle it out in a circus tent.
 
 "Hahahahaha," Francis stumbles out of the tent laughing. "You're a maaaniac!"
 
@@ -488,7 +488,7 @@ I hurry us away from the tent.
 
 "Plaza clear."
 
-Then there's silence on the earpiece. I inspect it for a mic. There is none. Good. I don't want $C to see what I have so I put it on my ear and flip my hood over my head.
+Then there's silence on the earpiece. I inspect it for a mic. There is none. Good. I don't want $Caresse to see what I have so I put it on my ear and flip my hood over my head.
 
 "Eagle confirmed. Site B9 to D9."
 
@@ -504,11 +504,11 @@ Then there's silence on the earpiece. I inspect it for a mic. There is none. Goo
 
 I recognize that voice. That voice is Dæmon's, $vour's CEO. The lingo was cryptic, but I could tell that some of them were worried about something. And Dæmon told them to stand down.
 
-"My ride's over here, guys," Lila said. It wasn't easy for her to keep us all corralled together as we wandered through the lot since Karl, Francis, and I were high as kites. And $C and Melody had enjoyed a few $gummy shots, although Melody was not around.
+"My ride's over here, guys," Lila said. It wasn't easy for her to keep us all corralled together as we wandered through the lot since Karl, Francis, and I were high as kites. And $Caresse and Melody had enjoyed a few $gummy shots, although Melody was not around.
 
 Out of the corner of my eye I saw the girl from the tent, the one who was covered in blood. She was laughing with her friends, stumbling through the parking lot. I wanted to tell her what I saw on her in the tent, and how horrible it was.
 
-"You in the paint!" I shout at her. $C immediately yanks the tassels on my hood to face her square on.
+"You in the paint!" I shout at her. $Caresse immediately yanks the tassels on my hood to face her square on.
 
 "We're leaving, *right now*," she tells me with eyes wide open and no smile to show.
 
@@ -518,7 +518,7 @@ Out of the corner of my eye I saw the girl from the tent, the one who was covere
 
 The travel home was Mr. Toad's Wild Ride with Goodie Lila at the small helm. Lights flying by, voices drifting in the wind. With my arms spread out screaming at the sky, it was a galactic spaceship tour of the Milky Way, the now hundreds of meteors racing us down the pike.
 
-Karl and Lila had set up the bedding in the parlor for $C (before I could get a word in edge-wise). Lila tuned the Glass to the local news. There was a news report that sounded serious.
+Karl and Lila had set up the bedding in the parlor for $Caresse (before I could get a word in edge-wise). Lila tuned the Glass to the local news. There was a news report that sounded serious.
 
 "That's so sad," Lila said.
 
@@ -540,9 +540,9 @@ No one paid mind to my mumbles.
 
 Karl and Francis had already passed out in their chairs and Lila wasn't in the room anymore.
 
-$C lay in her comfortings, looking at me with no emotion, just listening.
+$Caresse lay in her comfortings, looking at me with no emotion, just listening.
 
-"I saw it, $C," I tell her, pleading with her to understand me. "She was in the tent."
+"I saw it, $Caresse," I tell her, pleading with her to understand me. "She was in the tent."
 
 Still, nothing from her.
 
@@ -556,13 +556,13 @@ She raises her eyebrows at me in disinterest.
 
 She wipes the tired from her eyes, comfortably tucked in beneath her blankets.
 
-"$A," she says, annoyed with me. "It's late. We should go to sleep."
+"$Ander," she says, annoyed with me. "It's late. We should go to sleep."
 
 She closes her eyes to further her cause.
 
 "No. No," I say, staring her down, making sure the vitriol flowing through my blood was obvious. "You tell me right now. What just happened?"
 
-She opens her eyes. "Go. To. Sleep. $A."
+She opens her eyes. "Go. To. Sleep. $Ander."
 
 "Get up right fucking now," I tell her.
 
@@ -578,6 +578,6 @@ Lila runs out of Karl's room looking like she has just seen a ghost.
 
 A mix of Goomsense, pain, and regret travel through my body, stinging.
 
-"He deserved it," $C tells Lila as she steps over my body and picks up her purse from the card table. "Goodnite, Lila."
+"He deserved it," $Caresse tells Lila as she steps over my body and picks up her purse from the card table. "Goodnite, Lila."
 
 "Um, goodnight," Lila responds.

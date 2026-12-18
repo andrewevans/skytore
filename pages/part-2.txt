@@ -4,7 +4,7 @@ I wanted to tell my roommates about the hilarious night I had, but they were sti
 
 I woke up a while later to the crackling of gunfire and explosions. It was time to get up.
 
-"You fuckin chance!" Francis yelled at his Glass with one hand on the keys and the other sliding weapons across the screen. "Nah nah, I kid I kid. What up $A," he said as he welcomed me to the new day without breaking his concentration from the battlefield in front of him. "Did you gather that intel you were looking for last night? How'd it go?"
+"You fuckin chance!" Francis yelled at his Glass with one hand on the keys and the other sliding weapons across the screen. "Nah nah, I kid I kid. What up $Ander," he said as he welcomed me to the new day without breaking his concentration from the battlefield in front of him. "Did you gather that intel you were looking for last night? How'd it go?"
 
 "Dude it was awesome. I met this girl and her friend and I think I kissed her friend. I don't know." I tried to recount what exactly had happened. "It was like a dream I swear."
 
@@ -34,7 +34,7 @@ $G
 
 "No, it was some showman guy, like the kind you see at a carnival sideshow. He wasn't doing ventriloquist stuff. He stole my wallet." I knew my words made little sense, but it was difficult to describe quickly.
 
-"He put this in my wallet, but I forgot he said that. Then I told him that there was an ass in his--" I stopped my vulgarity just as our order landed. "He's one of $C's friends. $C is the girl from last night."
+"He put this in my wallet, but I forgot he said that. Then I told him that there was an ass in his--" I stopped my vulgarity just as our order landed. "He's one of $Caresse's friends. $Caresse is the girl from last night."
 
 "Good job, man," he said. "I think the radio said he'll be at The Gin tonite."
 
@@ -92,9 +92,9 @@ We both looked around the room for a minute, but to no avail. I told Francis the
 
 When I looked at the audience through my $vourcam, there were dozens of artistic $vourmeme floating around the venue. A couple transparent colorful unicorns prancing around the tops of everyone’s heads, clearly made by a very skilled artist, and a few people with the usual animal heads in place of their own. Sights like those where so many memes were condensed in a small area and interacting with one another made the real world seem so dull. When I put the phone away I noticed that most of the crowd was actually just wearing their customary all-black wardrobes.
 
-"Oh shit. I almost forgot to check in," I mentioned to Francis as I booted up $vour. It was still on $CX's profile.
+"Oh shit. I almost forgot to check in," I mentioned to Francis as I booted up $vour. It was still on $caressival's profile.
 
->check-in $CX $
+>check-in $caressival $
 @ The Cotton Gin
 
 "See if she checked in here," Francis suggested as he looked at my phone curiously.
@@ -103,9 +103,9 @@ He was right. She had checked in a moment ago. I felt the giddiness overwhelm me
 
 "There you go," Francis says as he nods toward the door. There she is, looking right at us, showing a bit of excitement herself.
 
-I shimmy my way through the crowd to greet her. "$C, funny to see you here." I tried to hide my anxiety with a stupid comment as we hugged.
+I shimmy my way through the crowd to greet her. "$Caresse, funny to see you here." I tried to hide my anxiety with a stupid comment as we hugged.
 
-"Really?" she replies. "Actually it's funny to see *you* here. Hi $A."
+"Really?" she replies. "Actually it's funny to see *you* here. Hi $Ander."
 
 "Come sit with me and my friend," I say as I point toward Francis who nods back. We make our way to our seats with Francis getting up to let her sit.
 
@@ -118,10 +118,10 @@ After their greetings we focus back on the show. I waited a few minutes to ask h
 >check-in francix $
 @ The Cotton Gin
 
->check-in $AX $
+>check-in $andirk $
 @ The Cotton Gin
 
-"Oo la la!" the dummy remarks at $C. She waves at him and closes the door behind her. The crowd laughs. I pretend to laugh.
+"Oo la la!" the dummy remarks at $Caresse. She waves at him and closes the door behind her. The crowd laughs. I pretend to laugh.
 
 "Niiice," Francis says in approval.
 
@@ -134,7 +134,7 @@ After their greetings we focus back on the show. I waited a few minutes to ask h
 >check-in melodic $
 @ The Cotton Gin
 
-"Silly!" a girl's voice excitedly rings out. $C gives Melody a strong hug as if they hadn't seen each other for a long time. Melody then turns to me. "I remember you."
+"Silly!" a girl's voice excitedly rings out. $Caresse gives Melody a strong hug as if they hadn't seen each other for a long time. Melody then turns to me. "I remember you."
 
 "Hi," I say. We give each other a quick hug, just long enough to qualify as a hug, with a world's distance between us.
 
@@ -156,13 +156,13 @@ She keeps her gaze on him as she answers. "$vour, dummy."
 
 The night went smoothly, and I successfully dodged any mention of Rose Garden. The traveling clown joined our cuatro after his performance, shared a couple jokes, and was off. I'm pretty sure he recognized me.
 
-The whole night I couldn't decide whether I should chat up $C like I wanted to or extract computational secrets from her. She was sharp and on her toes, though. Taking what I needed from this gem would not go unnoticed.
+The whole night I couldn't decide whether I should chat up $Caresse like I wanted to or extract computational secrets from her. She was sharp and on her toes, though. Taking what I needed from this gem would not go unnoticed.
 
 She was one of few in their Game Theory department who worked on the core mechanics of the app down to the metal. She would know the secrets of how it flowed, what worked and what didn't, and how to *cause* the users to do what they wanted them to do. It was clear they were creating playful rivalries between users, but recently the app started recommending strange actions, like checking in to natural disasters before they happened and rewarding the user generously for being there.
 
 "Your hair looks cute in a bun like that," I say.
 
-"You think?" $C says as she studies me for veracity and tightens her hair.
+"You think?" $Caresse says as she studies me for veracity and tightens her hair.
 
 Francis takes Melody's hand as he leads her to the dance floor. There was a female vocalist who had taken the stage singing some kickass rock 'n roll jams with her raspy soulful voice.
 
@@ -172,7 +172,7 @@ Francis takes Melody's hand as he leads her to the dance floor. There was a fema
 
 "My thoughts exactly," I say, slightly disappointed that she beat me to my own punchline.
 
-When the tatt'ed out singer wrapped up her set, so did we. On the street in front of The Gin, I exchanged numbers with $C. Melody and Francis did the same. Finally.
+When the tatt'ed out singer wrapped up her set, so did we. On the street in front of The Gin, I exchanged numbers with $Caresse. Melody and Francis did the same. Finally.
 
 The walk home was the usual debriefing of "I did this then I did that I should have done this should I have done that."
 
