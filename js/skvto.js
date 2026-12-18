@@ -451,13 +451,13 @@ const skvto = {
         .getVoices()
         .find((voice) => voice.name === "Nicky")
       if (utterThis.voice) {
-        utterThis.rate = 1.1
+        utterThis.rate = 1.13
         utterThis.pitch = 1.2
       } else {
         utterThis.voice = synth
           .getVoices()
           .find((voice) => voice.name === "Moira")
-        utterThis.rate = 0.9
+        utterThis.rate = 1.1
         utterThis.pitch = 1.2
       }
 
