@@ -74,7 +74,7 @@ Right before she got into the buggy whip that pulled up, she looked at me and pu
 
 I hadn't seen $C for some while. Neither of us were even reaching out to one another. But then I hit *the* snag. I couldn't figure out how $vour suggested a person's next movement. $vour would crunch the data it had in such a way that it would very accurately tell you where you *should* go next. It was clear that it had something to do with your friends and your geolocation, but how did it know that I could meet someone at a nearby park when they weren't even there... yet?
 
-After some back and forths, we decided to meet at a joint that was hip enough to earn a user a handful of points if they had a beacon nearby.
+After some back and forths, we decided to meet at a joint that was hip enough to earn a player a handful of points if they had a beacon nearby.
 
 >check-in $CX $
 @ Lucky Charm
@@ -498,7 +498,7 @@ Then there's silence on the earpiece. I inspect it for a mic. There is none. Goo
 
 "Kill $vourcam on all Plaza. People are starting to notice."
 
-"Hey guys, this is Station. We have, uh, I need Game Theory on this. There's a player showing perfect Eagle. She has been all night. She's in Plaza. It doesn't look good. All day. Everything accurate, but, uh, it doesn't look good."
+"Hey guys, this is Station. We have, uh, I need Game Theory on this. There's a user showing perfect Eagle. She has been all night. She's in Plaza. It doesn't look good. All day. Everything accurate, but, uh, it doesn't look good."
 
 "Station, this is Black. Do not interfere. Carry on."
 
