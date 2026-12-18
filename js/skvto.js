@@ -5,14 +5,14 @@ const skvtoData = {
   currentText: "",
   currentBlocks: [],
   properNounMarkdown: new Map([
-    [/\$four/gm, "Vour"], // Order matters
-    [/\$fourmeme/gm, "Vourmeme"],
-    [/\$fourcam/gm, "Vourcam"],
+    [/\$four/gm, "\\Vour"], // Order matters // Vour
+    [/\$fourmeme/gm, "\\Vourmeme"], // Vourmeme
+    [/\$fourcam/gm, "\\Vourcam"], // Vourcam
     [/\$capital/gm, "Capital"],
-    [/\$AX/gm, "ander"],
-    [/\$A/gm, "Ander"],
-    [/\$CX/gm, "caressival"],
-    [/\$C/gm, "Caresse"],
+    [/\$AX/gm, "andirk"], // enderk
+    [/\$A/gm, "Ander"], // Ender
+    [/\$CX/gm, "caressival"], // celestival
+    [/\$C/gm, "Caresse"], // Celeste
     [/\$G/gm, "4élix"],
   ]),
   markdown: {
@@ -490,6 +490,9 @@ const skvto = {
       synth.speak(utterThis)
     })
   },
+  /**
+   *
+   */
   init() {
     this.addBellToggle()
     this.addEditor()
@@ -610,6 +613,9 @@ const skvtoReader = {
 
     doOuterThing()
   },
+  /**
+   * Add Bells, Notifications, Check-in Fades, Editor
+   */
   init: function () {
     skvto.init()
     this.setupNewPage()
@@ -639,8 +645,11 @@ const skvtoReader = {
     newEl.classList.add("loading")
     this.reader.appendChild(newEl)
 
+    /**
+     * Fetch data, insert the data into the reader
+     */
     skvtoData
-      .setupNewData(skvtoData.page)
+      .setupNewData(skvtoData.page) // here
       .then(() => {
         this.fillReader()
         skvto.setCheckinFades()
