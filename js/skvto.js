@@ -2,6 +2,7 @@
 
 const skvtoData = {
   page: 1,
+  blockPage: 6,
   currentText: "",
   currentBlocks: [],
   properNounMarkdown: new Map([
@@ -168,6 +169,10 @@ const skvtoData = {
 
     this.currentText = await response.text()
     this.page = newPage
+
+    if (newPage === skvtoData.blockPage) {
+      document.getElementById("all").innerHTML = this.currentText
+    }
   },
   putData: function () {
     this.setBlocks()
