@@ -5,9 +5,9 @@ const skvtoData = {
   currentText: "",
   currentBlocks: [],
   properNounMarkdown: new Map([
-    [/\$four/gm, "\\Vour"], // Order matters // Vour
-    [/\$fourmeme/gm, "\\Vourmeme"], // Vourmeme
-    [/\$fourcam/gm, "\\Vourcam"], // Vourcam
+    [/\$vour/gm, "\\Vour"], // Order matters // Vour
+    [/\$vourmeme/gm, "\\Vourmeme"], // Vourmeme
+    [/\$vourcam/gm, "\\Vourcam"], // Vourcam
     [/\$capital/gm, "Capital"],
     [/\$AX/gm, "andirk"], // enderk
     [/\$A/gm, "Ander"], // Ender

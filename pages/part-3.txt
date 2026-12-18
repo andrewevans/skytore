@@ -40,7 +40,7 @@ There was still one enormous missing thread to this gamified social quilt: how d
 
 "They will need both a sense of purpose and a sense of accomplishment," Britten explained as we sat in front of my favorite cafe. She held a couple Masters degrees in Art Business and Sociology, she was young, cute, and kind of a bitch. "I think this game is ridden with holes. And your main competitor?"
 
-"$four," I said.
+"$vour," I said.
 
 "Yes," she said. "They will coin you out. Very quickly."
 
@@ -72,7 +72,7 @@ Right before she got into the buggy whip that pulled up, she looked at me and pu
 
 *
 
-I hadn't seen $C for some while. Neither of us were even reaching out to one another. But then I hit *the* snag. I couldn't figure out how $four suggested a person's next movement. $four would crunch the data it had in such a way that it would very accurately tell you where you *should* go next. It was clear that it had something to do with your friends and your geolocation, but how did it know that I could meet someone at a nearby park when they weren't even there... yet?
+I hadn't seen $C for some while. Neither of us were even reaching out to one another. But then I hit *the* snag. I couldn't figure out how $vour suggested a person's next movement. $vour would crunch the data it had in such a way that it would very accurately tell you where you *should* go next. It was clear that it had something to do with your friends and your geolocation, but how did it know that I could meet someone at a nearby park when they weren't even there... yet?
 
 After some back and forths, we decided to meet at a joint that was hip enough to earn a user a handful of points if they had a beacon nearby.
 
@@ -86,9 +86,9 @@ After some back and forths, we decided to meet at a joint that was hip enough to
 
 "What do you mean?" she asked.
 
-"In $four," I said. "The biggest selling point nowadays is that it's so accurate at its suggestions. Like it's telling us where to go, and we follow it because we know it's probably right."
+"In $vour," I said. "The biggest selling point nowadays is that it's so accurate at its suggestions. Like it's telling us where to go, and we follow it because we know it's probably right."
 
-"You lead $four," she said. Her demeanor went from relaxed to guarded with my comment. "It's just data that you've given the app."
+"You lead $vour," she said. Her demeanor went from relaxed to guarded with my comment. "It's just data that you've given the app."
 
 "I don't believe you," I said. The words shattered the spoken glass we were both dancing on, obstructing whatever innocent flow we had going. I was too obvious. I was too abrasive. But the fact was that I didn't believe her. And I wanted to see if she could hang with some heat.
 
@@ -132,13 +132,13 @@ She wrapped her arms behind my neck in the first sign of affection all night. "B
 
 "Your place," she said.
 
-"Did $four tell you that?" I joked.
+"Did $vour tell you that?" I joked.
 
 "Yes," she said. "See for yourself."
 
-With her arms again wrapped around me, I pulled out my phone to play along. I fired up $four and looked at the screen in my most academic poise. "Well it says," I said as I waited for the app to load. "It says-- fuck." I looked up at her. She looked at me to finish my thought.
+With her arms again wrapped around me, I pulled out my phone to play along. I fired up $vour and looked at the screen in my most academic poise. "Well it says," I said as I waited for the app to load. "It says-- fuck." I looked up at her. She looked at me to finish my thought.
 
-"It says we'll be at my house. Later tonite." I bit my lip and shook my head frustrated that I couldn't figure out how it knew. I laughed it off and looked around for some explanation. There was something more important than figuring out how $four knew that, though, and that was getting her back to my place.
+"It says we'll be at my house. Later tonite." I bit my lip and shook my head frustrated that I couldn't figure out how it knew. I laughed it off and looked around for some explanation. There was something more important than figuring out how $vour knew that, though, and that was getting her back to my place.
 
 The walk took a while, but we eventually made it through the mildest of drizzling rain.
 
@@ -156,7 +156,7 @@ The walk took a while, but we eventually made it through the mildest of drizzlin
 
 "Salutations," he said. "You play Risk?"
 
-"I've played a lot of Risk, and according to this guy", she said as she looked at me. "I 84 on people through $four."
+"I've played a lot of Risk, and according to this guy", she said as she looked at me. "I 84 on people through $vour."
 
 "Of course you do," Raiden said. "You're playing then. You can be red."
 
@@ -194,11 +194,11 @@ She was on to me just like I was on to her. She was good at that. But I was so f
 
 "I want to know."
 
-"You first," I popped back. "You started at $four recently, right?"
+"You first," I popped back. "You started at $vour recently, right?"
 
 "That's right."
 
-"And then $four added its recommendation feature, right?" I asked.
+"And then $vour added its recommendation feature, right?" I asked.
 
 "Soon after, yes," she said. "I'm pretty much in charge of that. I spearheaded that initiative."
 
@@ -208,7 +208,7 @@ She was on to me just like I was on to her. She was good at that. But I was so f
 
 "Oh my god he's bleeding," $C said.
 
-The night wrapped up quickly after that, with all of us bandaging Raiden's hand and hailing a ride for $C. I had learned two things that night: one, that she was a dangerous Risk player, and, two, that she was in charge of $four's recommendation engine. I was on the right track, but I had yet to get any details that I could emulate. There was a lot of thinking to do, so Francis and I headed to the roof.
+The night wrapped up quickly after that, with all of us bandaging Raiden's hand and hailing a ride for $C. I had learned two things that night: one, that she was a dangerous Risk player, and, two, that she was in charge of $vour's recommendation engine. I was on the right track, but I had yet to get any details that I could emulate. There was a lot of thinking to do, so Francis and I headed to the roof.
 
 "But how does a computer beat the best human player at chess?" Francis asked.
 
@@ -226,9 +226,9 @@ The night wrapped up quickly after that, with all of us bandaging Raiden's hand 
 
 "Continue."
 
-"Let's say the machine knew your favorite piece was the knight, and your weakest moments were after Blitzkreig offenses. And it knew you were left-handed and partial to moves on the left side of the board, and when you took a long time that meant you were working on getting your rooks and bishops out into battle." He was on to something. "If $four, or your app, could combine the machine's ability to cycle through a billion permutations with the ability to reason with you, to convince you, to misdirect you... that would be unstoppable."
+"Let's say the machine knew your favorite piece was the knight, and your weakest moments were after Blitzkreig offenses. And it knew you were left-handed and partial to moves on the left side of the board, and when you took a long time that meant you were working on getting your rooks and bishops out into battle." He was on to something. "If $vour, or your app, could combine the machine's ability to cycle through a billion permutations with the ability to reason with you, to convince you, to misdirect you... that would be unstoppable."
 
-"Fuckin' A," I mumbled. It didn't answer how $four did what it did, but it brought to light the method of a solid future-guessing algorithm. "She said something about a blueprint when I first met her. It's like the data actually becomes building blocks. Like how our DNA transcribes who we are going to be, from what we have been before, billions of eons in the making."
+"Fuckin' A," I mumbled. It didn't answer how $vour did what it did, but it brought to light the method of a solid future-guessing algorithm. "She said something about a blueprint when I first met her. It's like the data actually becomes building blocks. Like how our DNA transcribes who we are going to be, from what we have been before, billions of eons in the making."
 
 "Sitting on a roof," he said. I looked at him puzzled as I sealed the rolling paper of my spliff. He was already waiting patiently with his spliff rolled. "And after all those eons, this is what the blueprint has for us." He laughed. "We're sitting on a roof!"
 
@@ -279,9 +279,9 @@ I hobbled through the empty funeral parlor toward an open coffin. It looked comf
 >check-in bri10 $
 @ The Valley
 
-"They've been around for a long time," Britten said as she closed her menu. "They're still privately held. We don't know what they're investing in. Now everyone has $four."
+"They've been around for a long time," Britten said as she closed her menu. "They're still privately held. We don't know what they're investing in. Now everyone has $vour."
 
-"All of the cool ideas on these devices are based off of data that we have already given it," I said. "But it's like $four sees into the future. Or even crazier, it writes it."
+"All of the cool ideas on these devices are based off of data that we have already given it," I said. "But it's like $vour sees into the future. Or even crazier, it writes it."
 
 "Well then, my next question is very obvious," she said. "What have you uncovered from your girlfriend?"
 
@@ -303,7 +303,7 @@ She smacked her lips together in disappointment, closed her eyes, and took a dee
 
 "Hell yeah."
 
-We stood in front of the bay windows overlooking The Bay smoking our half cigars. There were streaks in the sky from meteors that disintegrated in the atmosphere. There were already a few incidents of meteors hitting land. Their remains were extremely valuable. I uncovered that $four had twice recommended going to locations near where the meteors were going to hit. Being there too soon would mean catastrophe, but being there soon after could mean riches.
+We stood in front of the bay windows overlooking The Bay smoking our half cigars. There were streaks in the sky from meteors that disintegrated in the atmosphere. There were already a few incidents of meteors hitting land. Their remains were extremely valuable. I uncovered that $vour had twice recommended going to locations near where the meteors were going to hit. Being there too soon would mean catastrophe, but being there soon after could mean riches.
 
 "The carnival might be canceled, they said." Karl said.
 
@@ -329,7 +329,7 @@ We stood in front of the bay windows overlooking The Bay smoking our half cigars
 
 "Means we're going to the goddamn carnival is what it means," I said as I threw my fedora at him.
 
-There was buzz about a scary haunted house and a lot of encouragement to swarm the place with $fourmeme. $G was going to be there too. If there was an Oz curtain, it would be at this carnival, and I was about to look behind it. I was running out of time.
+There was buzz about a scary haunted house and a lot of encouragement to swarm the place with $vourmeme. $G was going to be there too. If there was an Oz curtain, it would be at this carnival, and I was about to look behind it. I was running out of time.
 
 "Alright alright I got it!" Francis walked in the front door with a sack held high in the air.
 
@@ -355,13 +355,13 @@ She sighed. "See you then."
 
 This textbook carnival freak show was only in town for one night, it had never been there before, and would most likely never legally continue, so we all made a night out of it.
 
-A phone playing a live video shows up in front of my face. It's facing me showing me in a cowboy hat and a girl next to me wearing daisy dukes. It's me and $C on her $fourcam.
+A phone playing a live video shows up in front of my face. It's facing me showing me in a cowboy hat and a girl next to me wearing daisy dukes. It's me and $C on her $vourcam.
 
 "Nice one," I say. I turn around to hug her. Melody is with her. "That looked pretty real."
 
 "We're going to that rodeo tomorrow, remember?" she asks.
 
-"I remember," I say. "Good job $four. You told it, huh?"
+"I remember," I say. "Good job $vour. You told it, huh?"
 
 "It's getting sooo good!" she says in excitement. "The show's about to start at the main stage. Let's get up there! Stay by my side." Melody pulls out a contraption holding $gummy shots, and they both shoot two each.
 
@@ -402,7 +402,7 @@ Karl is playing with the tassels on his coat, clearly much farther along on his 
 
 I walk up to a mother and child and greet them. "Good evening to the both of you. Of you too." Nothing. $C is at my side like a concubine. She nods at the clown to let him know it's OK.
 
-"$C, come onnnn," I say. "Let me in on this. $four's picking up on my... Oh boy here we go." The psychedelics just kicked in for sure.
+"$C, come onnnn," I say. "Let me in on this. $vour's picking up on my... Oh boy here we go." The psychedelics just kicked in for sure.
 
 Francis comes running up. I didn't know he had walked away or how much time had passed.
 
@@ -426,7 +426,7 @@ Francis comes running up. I didn't know he had walked away or how much time had 
 
 The two clowns silently welcoming people into the tent also have earpieces. The drug may be impairing my judgment, but this tent looks like a lot of fun.
 
-Everyone inside is wandering around with their phones out $fourcam'ing the experience. The music is dancy and everyone's having a great time. There doesn't appear to be any other purpose of this tent but to cam each other. There must be something special about this tent.
+Everyone inside is wandering around with their phones out $vourcam'ing the experience. The music is dancy and everyone's having a great time. There doesn't appear to be any other purpose of this tent but to cam each other. There must be something special about this tent.
 
 I'm pulling my phone out when I notice Francis already has his out giggling at what he sees.
 
@@ -434,9 +434,9 @@ I'm pulling my phone out when I notice Francis already has his out giggling at w
 
 "Hahahaha dude where are we?"
 
-My $fourcam shows him without any extras. $C has a tornado-like wind swirling around her. She has a red liquid decorating her hair, even more when her neck turned so.
+My $vourcam shows him without any extras. $C has a tornado-like wind swirling around her. She has a red liquid decorating her hair, even more when her neck turned so.
 
-I mozy away from my friends to enjoy the psychedelics and the $fourcam. It's way more realistic than normal. None of the usual fantasy creatures floating around. Seconds later, $C is again by my side.
+I mozy away from my friends to enjoy the psychedelics and the $vourcam. It's way more realistic than normal. None of the usual fantasy creatures floating around. Seconds later, $C is again by my side.
 
 A girl, clearly drunk, walks up to me with her phone pointed at me. "Haha you're all wet," she says.
 
@@ -496,13 +496,13 @@ Then there's silence on the earpiece. I inspect it for a mic. There is none. Goo
 
 "Eclipse increased on D7."
 
-"Kill $fourcam on all Plaza. People are starting to notice."
+"Kill $vourcam on all Plaza. People are starting to notice."
 
 "Hey guys, this is Station. We have, uh, I need Game Theory on this. There's a player showing perfect Eagle. She has been all night. She's in Plaza. It doesn't look good. All day. Everything accurate, but, uh, it doesn't look good."
 
 "Station, this is Black. Do not interfere. Carry on."
 
-I recognize that voice. That voice is Daemon's, $four's CEO. The lingo was cryptic, but I could tell that some of them were worried about something. And Daemon told them to stand down.
+I recognize that voice. That voice is Daemon's, $vour's CEO. The lingo was cryptic, but I could tell that some of them were worried about something. And Daemon told them to stand down.
 
 "My ride's over here, guys," Lila said. It wasn't easy for her to keep us all corralled together as we wandered through the lot since Karl, Francis, and I were high as kites. And $C and Melody had enjoyed a few $gummy shots, although Melody was not around.
 

@@ -175,7 +175,7 @@ She taps on the rail rapidly. She perfects her posture and turns her body to fac
 
 We strolled atop the rolling green coastal hills on the warmest and sunniest of days with a sky unbothered by a single cloud, lightly tattered with those common streaks of stardust. With no devices on us, we were freed from our self-imposed matrix.
 
-"What did you do before $four?" I ask.
+"What did you do before $vour?" I ask.
 
 "I was working on something very similar to your app," she says. "Until I met Daemon."
 
@@ -187,7 +187,7 @@ Figures. I made a spinning-around-the-pole motion with my finger. She shakes her
 
 She told me everything.
 
-Daemon read her white paper about people's personal information and social data mining. He found her at da club, recruited her, and so began $four's recommendation engine. It was heavily based on a person's daily patterns. Most people live simple, repetitive lives with only a few moveable levers to alter. Although a lot of the technical aspects of the algorithms went over my head, I understood that its pinpoint accuracy came from the subtlety of its suggestions; It offered the users a future that was only a hair different than their original fate. The delta between what the players wanted and what the code preferred, though, was creating a rift.
+Daemon read her white paper about people's personal information and social data mining. He found her at da club, recruited her, and so began $vour's recommendation engine. It was heavily based on a person's daily patterns. Most people live simple, repetitive lives with only a few moveable levers to alter. Although a lot of the technical aspects of the algorithms went over my head, I understood that its pinpoint accuracy came from the subtlety of its suggestions; It offered the users a future that was only a hair different than their original fate. The delta between what the players wanted and what the code preferred, though, was creating a rift.
 
 Very quickly the data learned its own accuracy, its 'Eclipse' of reality, and would act on that as well. Some people were easily influenced. Some were born influencers. And they all liked their virtual and real-world rewards.
 

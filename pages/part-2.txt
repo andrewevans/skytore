@@ -18,7 +18,7 @@ The end goal of Rose Garden was to encourage development of socially positive bu
 
 One milestone of success was for a nearby slum to increase its educational ratings within the near future as a result of actions taken by Rose Garden. It was a feat nearly impossible to accomplish, but I was confident that if I could get the funding and interest in this app, then we would see a New Vegas type of growth in places that were not expected to succeed.
 
-There was fresh grub to be had, so Francis and I walked to the new dump down the street as $four had suggested. He brought his radio tuned to a bulletin about a ventriloquist named Felix coming to town, followed by a permanent flow of nonsensical chatter.
+There was fresh grub to be had, so Francis and I walked to the new dump down the street as $vour had suggested. He brought his radio tuned to a bulletin about a ventriloquist named Felix coming to town, followed by a permanent flow of nonsensical chatter.
 
 I ordered the classic and took a seat near the front. I added my coin to my wallet and saw a metal card with a finely etched image of a desolate plain at sundown. I squinted to see a character in the distance: a smiling jack-in-the-block joker skipping along. I froze. The joker's face kind of looked like that magic guy from the night before. The caption below the image read:
 
@@ -42,7 +42,7 @@ $G
 
 I needed to get as much work done as possible before then to ensure meeting my deadline. Rose Garden had to be a loosely stitched prototype by the morrow or the investors would second-guess my ability to deliver in a timely fashion.
 
-Most of the necessary game mechanics were in place for a very rudimentary version. I tied into various maps for landmarks and business locations, public tax documents for revenues, census data for population density, police reports for criminal activity, $four for the firehose of human traffic stats, and a handful of manual entries for things that lacked mineable data.
+Most of the necessary game mechanics were in place for a very rudimentary version. I tied into various maps for landmarks and business locations, public tax documents for revenues, census data for population density, police reports for criminal activity, $vour for the firehose of human traffic stats, and a handful of manual entries for things that lacked mineable data.
 
 For a game like this, it wasn't always clear what to set certain constants to, like how many beacons a player starts with to lay claim to areas or how much reputation a player earns, but these were all adjustable once the beta group began playing the game and churning through the algorithms. Some aspects were simple, like less crime meant more points. Other aspects were very subjective, like what more churches should earn an area or whether more bars was a good thing. It was clearly skewed to my personal beliefs, but all of that was adjustable once we saw it in action.
 
@@ -90,9 +90,9 @@ I didn't come here to see a grown man talk to a doll. I came here to find my lad
 
 We both looked around the room for a minute, but to no avail. I told Francis there was no guarantee they would be here. Either way, we were going to enjoy our spirits and have a good time.
 
-When I looked at the audience through my $fourcam, there were dozens of artistic $fourmeme floating around the venue. A couple transparent colorful unicorns prancing around the tops of everyone’s heads, clearly made by a very skilled artist, and a few people with the usual animal heads in place of their own. Sights like those where so many memes were condensed in a small area and interacting with one another made the real world seem so dull. When I put the phone away I noticed that most of the crowd was actually just wearing their customary all-black wardrobes.
+When I looked at the audience through my $vourcam, there were dozens of artistic $vourmeme floating around the venue. A couple transparent colorful unicorns prancing around the tops of everyone’s heads, clearly made by a very skilled artist, and a few people with the usual animal heads in place of their own. Sights like those where so many memes were condensed in a small area and interacting with one another made the real world seem so dull. When I put the phone away I noticed that most of the crowd was actually just wearing their customary all-black wardrobes.
 
-"Oh shit. I almost forgot to check in," I mentioned to Francis as I booted up $four. It was still on $CX's profile.
+"Oh shit. I almost forgot to check in," I mentioned to Francis as I booted up $vour. It was still on $CX's profile.
 
 >check-in $CX $
 @ The Cotton Gin
@@ -148,7 +148,7 @@ After their greetings we focus back on the show. I waited a few minutes to ask h
 
 "How did you know him?" I ask.
 
-She keeps her gaze on him as she answers. "$four, dummy."
+She keeps her gaze on him as she answers. "$vour, dummy."
 
 "Ahahaha," Francis chuckles again, as if he is a wind-up doll with two lines.
 
