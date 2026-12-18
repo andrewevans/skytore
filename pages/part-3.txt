@@ -6,7 +6,7 @@ I had a big day ahead of me.
 
 *
 
-A few steps out of $capital headquarters I realized how much sweat had built up on my forehead. I wiped it away and frantically constructed my spliff. It was a rough meeting. The prototype demo of Rose Garden went well, but they didn't seem entirely enthused. They didn't ask enough questions and they didn't fully get what I was doing. I wanted them to chat for hours about the awesomeness of flowing mindless pop culture into ecstatic social reform. They were money people, and they always would be. I was kidding myself that any moral imperative would affect their judgment.
+A few steps out of $capital Tower I realized how much sweat had built up on my forehead. I wiped it away and frantically constructed my spliff. It was a rough meeting. The prototype demo of Rose Garden went well, but they didn't seem entirely enthused. They didn't ask enough questions and they didn't fully get what I was doing. I wanted them to chat for hours about the awesomeness of flowing mindless pop culture into ecstatic social reform. They were money people, and they always would be. I was kidding myself that any moral imperative would affect their judgment.
 
 *
 
@@ -16,7 +16,7 @@ A few steps out of $capital headquarters I realized how much sweat had built up 
 
 The courier turned around and gave me a thumbs up. Even he believed in me. Despite the lackluster presentation, these people believed that it was a viable product with promise in the near future. I couldn't wait to tell my friends.
 
-I walked back inside with my fist clenched in victory. Karl walked out of his room with a wearing his morning chin warmer that looked like a knitted wool beard. "You won man, yeaaaah," he mumbled.
+I walked back inside with my fist clenched in victory. Karl walked out of his room with wearing his morning chin warmer that looked like a knitted wool beard. "You won man, yeaaaah," he mumbled.
 
 "Yeah I did," I said. "And the whole world's gonna hear about it!"
 
@@ -24,7 +24,7 @@ I walked back inside with my fist clenched in victory. Karl walked out of his ro
 
 "This next go," I said in a calmer voice. "It's this go. All hell can't stop us now."
 
-We gathered in the war room on my house's freshly built second story. Its glass walls didn't match the rest of the structure's craftsman decor at all, but it let in the sunshine. The celebration was only minutes long. My framed Jessica Rabbit drawing and server equipment caught some strays from all of us shotgunning beers. Then I got back to work.
+We gathered in the war room on my house's freshly built second story. Its glass walls didn't match the rest of the structure's craftsman decor at all, but it let in the sunshine. The celebration was only moments long. My framed Jessica Rabbit drawing and server equipment caught strays from all of us shotgunning beers. Then I got back to work.
 
 Most of the heavy lifting had already been done. Beacons would pop up all around the map from the hundreds of bots pretending to play. I could artificially feed in a park here, destroy a library there, delete some crime across town, or create dozens of beacons at a nearby historical site.
 
@@ -204,7 +204,7 @@ She was on to me just like I was on to her. She was good at that. But I was so f
 
 "You what? Anyways, what databases do you feed off of to figure out the--" I said, interrupted by a person falling and glass breaking.
 
-"Ouwwwww," Raiden muttered as he held his bloody hand along with a bloody crack on the Glass next to him.
+"Ouwwww," Raiden muttered as he held his bloody hand along with a bloody crack on the Glass next to him.
 
 "Oh my god he's bleeding," $C said.
 
@@ -375,7 +375,7 @@ My phone chimes in my pocket. It says I just checked in to '$G'.
 "What the fuck," I say. "$C, why did my phone just check me in to $G?"
 
 >check-in $AX $
-@ $C
+@ $CX
 
 I look at her for an answer. She looks at me like she's surprised. Then my phone chimes again. This time it says I've checked in to '$CX'.
 
