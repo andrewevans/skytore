@@ -177,7 +177,7 @@ We strolled atop the rolling green coastal hills on the warmest and sunniest of 
 
 "What did you do before $vour?" I ask.
 
-"I was working on something very similar to your app," she says. "Until I met Daemon."
+"I was working on something very similar to your app," she says. "Until I met Dæmon."
 
 "Where did you meet him?"
 
@@ -187,7 +187,7 @@ Figures. I made a spinning-around-the-pole motion with my finger. She shakes her
 
 She told me everything.
 
-Daemon read her white paper about people's personal information and social data mining. He found her at da club, recruited her, and so began $vour's recommendation engine. It was heavily based on a person's daily patterns. Most people live simple, repetitive lives with only a few moveable levers to alter. Although a lot of the technical aspects of the algorithms went over my head, I understood that its pinpoint accuracy came from the subtlety of its suggestions; It offered the users a future that was only a hair different than their original fate. The delta between what the players wanted and what the code preferred, though, was creating a rift.
+Dæmon read her white paper about people's personal information and social data mining. He found her at da club, recruited her, and so began $vour's recommendation engine. It was heavily based on a person's daily patterns. Most people live simple, repetitive lives with only a few moveable levers to alter. Although a lot of the technical aspects of the algorithms went over my head, I understood that its pinpoint accuracy came from the subtlety of its suggestions; It offered the users a future that was only a hair different than their original fate. The delta between what the players wanted and what the code preferred, though, was creating a rift.
 
 Very quickly the data learned its own accuracy, its 'Eclipse' of reality, and would act on that as well. Some people were easily influenced. Some were born influencers. And they all liked their virtual and real-world rewards.
 
@@ -205,11 +205,11 @@ The algorithm grew to be vain. It learned that if reward encouraged people to fo
 
 "Did you create those mechanics?"
 
-"I'm the creator. Daemon's the instigator," she says. "Algorithms folding into algorithms." She shakes her head. "I've seen it choose from a million choices and it chooses freaky things now."
+"I'm the creator. Dæmon's the instigator," she says. "Algorithms folding into algorithms." She shakes her head. "I've seen it choose from a million choices and it chooses freaky things now."
 
 "Can't you just adjust it?"
 
-"Not anymore!" she says. "Daemon won't let me, and it's tearing apart at the seams."
+"Not anymore!" she says. "Dæmon won't let me, and it's tearing apart at the seams."
 
 "How so?"
 
