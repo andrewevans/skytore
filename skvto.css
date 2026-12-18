@@ -1,0 +1,290 @@
+:root {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #000;
+    color: #d3d3d3;
+    margin: 0;
+}
+
+#reader {
+    margin: 0 auto;
+    max-width: 600px;
+    padding: 40px;
+    word-wrap: break-word;
+    min-height: 100vh;
+}
+
+nav {
+    margin: 0 auto;
+    max-width: 600px;
+    display: flex;
+    justify-content: space-between;
+    clear: both;
+}
+
+@media (max-width: 1025px) {
+    #reader {
+        /*margin: 10px;*/
+        /*max-width: inherit;*/
+        padding: 0;
+    }
+}
+
+h1 {
+    font-size: 80px;
+}
+
+h1 {
+    margin: 0 20px;
+    padding-top: 5vh;
+    padding-bottom: calc(33vh - 5vh - 1.8em);
+    line-height: 1.8em;
+    font-family: 'Trickster', nyt-imperial, georgia, 'times new roman', times, serif;
+    color: #cccdcc;
+    text-align: right;
+    text-indent: 0;
+    font-weight: normal;
+    -webkit-font-smoothing: antialiased;
+}
+
+p {
+    font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+    text-indent: 2em;
+    -webkit-font-smoothing: antialiased;
+    font-size: 20px;
+    line-height: 1.6666666667;
+}
+
+hr {
+    border: none;
+    text-align: center;
+}
+
+hr[data-val]::after {
+    content: attr(data-val);
+    letter-spacing: 24px;
+}
+
+p.data-dirty {
+    border-left: 1px solid #d3d3d3;
+    padding-left: 1em;
+}
+
+.pagination {
+    list-style: none;
+    display: flex;
+}
+
+aside {
+    text-align: right;
+    width: 33%;
+    display: block;
+    float: left;
+    margin: 10px 40px 10px -40%;
+    background: #1f2228;
+    color: #ccc;
+}
+
+aside:nth-of-type(2n) {
+    float: right;
+    text-align: left;
+    margin: 0 -40% 0 40px;
+}
+
+aside p {
+    padding: 10px 10px 10px 5px;
+    font-size: 0.9em;
+    text-indent: 0em;
+    margin: 5px 1px 5px 1px;
+    font-family: monospace;
+    letter-spacing: -0.7px;
+}
+
+aside:nth-of-type(2n) p {
+    padding: 10px 5px 10px 10px;
+}
+
+nav a,
+label.switch {
+    background: #1f2228;
+    color: #ccc;
+    padding: 10px;
+    margin: 5px 1px 5px 1px;
+    flex-basis: 46%;
+    font-family: 'Open Sans', Arial, Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    line-height: 1.6666666667;
+    text-decoration: none;
+}
+
+label.switch {
+    cursor: pointer;
+    font-family: Webdings-Regular;
+}
+
+nav a:nth-of-type(2n) {
+    text-align: right;
+}
+
+nav span {
+    margin: 0 10px;
+}
+
+nav#edit,
+nav#bells {
+    display: block;
+    width: fit-content;
+    height: 3em;
+    padding-top: 3em;
+}
+
+nav#bells {
+    width: initial;
+    padding-top: 0;
+}
+
+nav#edit[data-active="true"],
+nav#bells label.switch[aria-checked="true"] {
+    filter: invert();
+}
+
+nav#edit span:nth-child(1),
+nav#bells span:nth-child(1) {
+    display: none;
+}
+
+nav#edit span:nth-child(2) {
+    display: inline-block;
+    transform: rotate(90deg);
+}
+
+@media (max-width: 1025px) {
+    p {
+        font-size: 24px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    aside {
+        display: inline-block;
+        float: left;
+        margin: 0 10px 0 0;
+        width: calc(50% - 10px);
+    }
+
+    aside:nth-of-type(2n) {
+        float: right;
+        text-align: left;
+        margin: 0 0 0 10px;
+    }
+}
+
+#all {
+    /*padding-top: 300vh;*/
+    background-image: url('assets/stars-loop.png');
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+#all {
+    background: #141515;
+    background: #121212;
+}
+
+@font-face {
+    font-family: "Trickster";
+    src: local("Trickster"),
+    url("imperial-normal-500.ttf") format("opentype") tech(color-COLRv1),
+}
+
+@font-face {
+    font-family: "Webdings-Regular";
+    src: local("Webdings-Regular"),
+    url("Webdings-Regular.ttf") format("opentype") tech(color-COLRv1),
+}
+
+p {
+    padding: 0;
+    border: 0;
+    text-size-adjust: 100%;
+    font: inherit;
+    vertical-align: baseline;
+    margin-bottom: 0.78125rem;
+    margin-top: 0;
+    overflow-wrap: break-word;
+    /*color: var(--color-content-secondary,#363636);*/
+    color: #d3d3d3;
+    font-family: 'Trickster', nyt-imperial, georgia, 'times new roman', times, serif;
+    font-size: 1.125rem;
+    line-height: 1.7625rem;
+    margin-left: 20px;
+    margin-right: 20px;
+    /*width: calc(100% - 40px);*/
+    /*max-width: 600px;*/
+}
+
+p.webdinged {
+    font-family: Webdings-Regular;
+    color: #808080;
+}
+
+h2 {
+    margin: 0 20px;
+    padding-top: 5vh;
+    padding-bottom: calc(33vh - 5vh - 1.8em);
+    font-size: 36px;
+    display: block;
+    letter-spacing: 21px; /* or 3 */
+    word-wrap: break-word;
+    line-height: 43px; /* or 25 */
+    font-family: monospace;
+    word-spacing: 600px;
+    white-space: pre-line;
+    text-align: right;
+    transition: all 0.5s;
+}
+
+p.marked {
+    transition: all 0.5s;
+    color: #121212;
+    background-color: #d3d3d3;
+    scroll-margin-top: 10vh;
+}
+
+aside.marked p {
+    color: #121212;
+    background-color: #d3d3d3;
+    scroll-margin-top: 10vh;
+}
+
+.hidden-checkin p {
+    font-size: 0.5em;
+    color: transparent;
+    font-family: Webdings-Regular;
+    text-shadow: #d3d3d3 0 0 5px;
+    /*visibility: hidden;*/
+}
+
+nav#bells label.switch span,
+nav#bells [role="switch"] {
+    display: none;
+}
+
+nav#bells label.switch::after {
+    content: ".";
+}
+
+nav#bells label.switch[aria-checked="true"]::after {
+    content: "l";
+}
+
+pre {
+    font-size: 2px;
+    filter: invert(1);
+    background: #121212;
+    color: #d3d3d3;
+}
