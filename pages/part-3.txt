@@ -33,10 +33,10 @@ There was still one enormous missing thread to this gamified social quilt: how d
 *
 
 >check-in $AX $
-@ La Rotonde
+@ The Valley
 
 >check-in bri10 $
-@ La Rotonde
+@ The Valley
 
 "They will need both a sense of purpose and a sense of accomplishment," Britten explained as we sat in front of my favorite cafe. She held a couple Masters degrees in Art Business and Sociology, she was young, cute, and kind of a bitch. "I think this game is ridden with holes. And your main competitor?"
 
@@ -274,10 +274,10 @@ I hobbled through the empty funeral parlor toward an open coffin. It looked comf
 *
 
 >check-in $AX $
-@ La Rotonde
+@ The Valley
 
 >check-in bri10 $
-@ La Rotonde
+@ The Valley
 
 "They've been around for a long time," Britten said as she closed her menu. "They're still privately held. We don't know what they're investing in. Now everyone has $four."
 

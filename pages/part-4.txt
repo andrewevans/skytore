@@ -17,7 +17,7 @@ Francis called just as I was about the check in.
 "I got it, what you told me to get. From her phone," he said.
 
 >check-in bri10
-@ La Rotonde
+@ The Valley
 
 "That's grouch. How?" I leaned toward Britten and told her, “I must away.” She nodded and waved me away.
 
@@ -58,10 +58,10 @@ When the algorithm’s predictions were wrong, it would loop through countless d
 "Yes you have it and it's ready! That's what you're going to tell me, right?" Britten lit up with the falsest glee I had ever seen.
 
 >check-in $AX
-@ La Rotonde
+@ The Valley
 
 >check-in bri10
-@ La Rotonde
+@ The Valley
 
 "Yes I do actually," I retorted.
 
