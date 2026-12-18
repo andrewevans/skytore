@@ -49,7 +49,7 @@ Instead of walking down 4th Street to work today, it suggested one user walk dow
 
 Another user was persuaded that she use 5th Street this morning as well. Its Eclipse was low, but if they both confirmed that block, they would then be led to a chain of high Eclipsed blocks with their threads intertwined through the maze, ending at her flat that night. And it was her place repeatedly thereafter as their blocks merged, all the way to the right edge of where the new blocks were birthed.
 
-Every moment that passed affected the data. Eclipses constantly adjusted on future blocks while missed blocks were destroyed for their failures. And when high eclipsed blocks were missed, it sent a flurry of data adjustments lighting up the screen like fireworks; the algorithm clearly didn’t like being wrong.
+Every moment that passed affected the data. Eclipses constantly adjusted on future blocks while missed blocks were destroyed for their failures. And when high Eclipsed blocks were missed, it sent a flurry of data adjustments lighting up the screen like fireworks; the algorithm clearly didn’t like being wrong.
 
 When the algorithm’s predictions were wrong, it would loop through countless drafts of possibilities in a dazzle of glittering threads, rearranging in hopes of finding some preferred set. Each of those changes caused rippling changes through the data as far as the Glass could display. This helpless fit would go on until it found a comfortable stasis, and then all was calm again.
 
