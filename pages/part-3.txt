@@ -353,13 +353,15 @@ She sighed. "See you then."
 
 *
 
-This textbook carnival freak show was only in town for one night, it had never been there before, and would most likely never legally continue, so we all made a night out of it.
-
 >check-in francix $
 @ Fair
 
 >check-in $andirk $
 @ Fair [dev-nightly]
+
+This textbook carnival freak show was only in town for one night, it had never been there before, and would most likely never legally continue, so we all made a night out of it.
+
+A phone playing a live video shows up in front of my face. It's facing me showing me in a cowboy hat and a girl next to me wearing daisy dukes. It's me and $Caresse on her $vourcam.
 
 >check-in $caressival $
 @ Fair [dev-nightly]
@@ -367,27 +369,25 @@ This textbook carnival freak show was only in town for one night, it had never b
 >check-in melodic $
 @ Fair [dev-nightly]
 
-A phone playing a live video shows up in front of my face. It's facing me showing me in a cowboy hat and a girl next to me wearing daisy dukes. It's me and $Caresse on her $vourcam.
-
 "Nice one," I say. I turn around to hug her. Melody is with her. "That looked pretty real."
 
 "We're going to that rodeo tomorrow, remember?" she asks.
 
 "I remember," I say. "Good job $vour. You told it, huh?"
 
-"It's getting sooo good!" she says in excitement. "The show's about to start at the main stage. Let's get up there! Stay by my side." Melody pulls out a contraption holding $gummy shots, and they both shoot two each.
+"It's getting sooo good!" she says in excitement. "The show's about to start at the main stage. Let's get up there! Stay by my side." Melody pulls out a contraption holding mystery $gummy shots, and they both shoot two each.
 
 "Here comes $G," I say, half amused, trying to pay attention through the Goomsense trickle.
 
 >check-in $andirk $
-@ $G
+@ $G [dev-nightly]
 
 My phone chimes in my pocket. It says I just checked in to '$G'.
 
-"What the fuck," I say. "$Caresse, why did my phone just check me in to $G?"
+"What the fuck," I say. "$Caresse, how did I check in to $G?"
 
 >check-in $andirk $
-@ $caressival
+@ $caressival [dev-nightly]
 
 I look at her for an answer. She looks at me like she's surprised. Then my phone chimes again. This time it says I've checked in to '$caressival'.
 
@@ -398,11 +398,11 @@ I look at her for an answer. She looks at me like she's surprised. Then my phone
 It chimes again.
 
 >check-in $andirk
-@ francix
+@ francix [dev-nightly]
 
 "It knows who I'm interacting with. Awesome!" I exclaim.
 
-I think I know what's going on. A clown with a tablet in his hand steps closer to me looking at my phone. He does the 'kill it' motion to another clown wearing a headset.
+A clown with a tablet in his hand steps closer to me looking at my phone. He does the 'kill it' motion to another clown.
 
 "Lila," I turn to face Lila. "Watch this Lila I'm about to check in to *you*. Watch."
 
@@ -410,7 +410,7 @@ I think I know what's going on. A clown with a tablet in his hand steps closer t
 
 "Lila hey hi how are you so I says to mables I says," I say to Lila, pretending to have a conversation with her. "We're talking hey hi. Hey -- hmm. Stopped working."
 
-$Caresse remains stitched to my side like a concubine with her arms folded. She nods at the clown to let him know it's OK.
+$Caresse remains stitched to my side like a concubine with arms folded. She nods at the clown to let him know it's OK.
 
 "$Caresse, come onnn," I say. "Let me in on this. $vour's picking up on my... oh... here we go." The psychedelics just kicked in for sure.
 
@@ -454,7 +454,7 @@ I point the cam at her. "You're -- oh my god. Not good not good!"
 
 "Hahaha you're drunk," she says and prances away.
 
-My phone stays on her. The clarity of the damage to her head is far too real. Her entire top half is covered in blood, her face bludgeoned and disfigured. There's yellow paint all over her clothes. I see a couple other people distance themselves from her as they look through their lenses and show their friends.
+My focus froze on her augmented image until she was out of view. The clarity of the damage to her head is far too real. Her entire top half is covered in blood, her face bludgeoned and disfigured. There's yellow paint all over her clothes. I see a couple other people distance themselves from her as they look through their lenses and show their friends.
 
 "$Caresse what the fuck!" I scream. "She's done-fer! Oh my god."
 
