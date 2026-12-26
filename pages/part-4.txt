@@ -39,7 +39,7 @@ If I couldn’t get to $Caresse, Francis could still get to Melody. She was my n
 
 It was a goldmine. Data queries, notes on algorithms, passwords stored in plain text. Stupid girl.
 
-As I rifled through the data, it became even more confusing. The data was grouped as “blocks”, dating into the distant past and into the near future. Future data blocks were marked with an 'Eclipse' that looked like probability ratios coupling each future block. Most blocks were marked as unlikely, and a few as near definite.
+As I rifled through the data, it became even more confusing. The data was grouped as “blocks”, dating into the distant past and into the near future. An 'Eclipse' value that looked like probability ratios coupled each future block. Most blocks were marked as unlikely, and a few as near definite.
 
 Most users had very repetitive blocks: from work to home, and back again. These simple lives were enticed with blocks ever so slightly off their beaten paths.
 
@@ -69,7 +69,7 @@ Her eyes widened in disbelief. She prepared her plume over her notes. "Okay, let
 
 "It's like a million little fibers in the wind trying to catch grains of sand," I explained. "It's beautiful. It can--"
 
-"In less idiot terms please," she remarked.
+"In less idiot terms, please," she remarked.
 
 "They map out our actions into connected blocks and artificially cause fluctuations in these chains!"
 
