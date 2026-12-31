@@ -41,7 +41,7 @@ It was a goldmine. Data queries, notes on algorithms, passwords stored in plain 
 
 As I rifled through the data, it became even more confusing. The data was grouped as “blocks”, dating into the distant past and into the near future. An 'Eclipse' value that looked like probability ratios coupled each future block. Most blocks were marked as unlikely, and a few as near definite.
 
-Most users had very repetitive blocks: from work to home, and back again. These simple lives were enticed with blocks ever so slightly off their beaten paths.
+Most users had very repetitive blocks: from home to work, and back again. These simple lives were enticed with blocks ever so slightly off their beaten paths.
 
 I projected the data on my cracked Glass to display it as a scrolling marquee. It looked like a puzzle, but it didn't feel like one. That flat translucent crystal ball in front of me was stitching together our likely near future, and parts of it were shown through Raiden's stained blood.
 
@@ -105,7 +105,7 @@ It was pouring rain in the middle of the night. Who would be at the door at this
 
 I stumbled through the dark house to get to the front door. The door bell kept ringing.
 
-I looked through the peep hole. It was Melody with somebody behind her at the bottom of the steps.
+I looked through the peep-hole. It was Melody with somebody behind her at the bottom of the steps.
 
 I opened the unlocked door. She was drenched from head to toe. Her signature eyeliner was dripping down her furious face.
 
@@ -125,7 +125,7 @@ When I woke, it was still night. And there was a storm. My phone was ringing. By
 
 *
 
-I was hoping this was the place she told me to meet her. Her only remark was "at the place we skipped when we were walking in the rain, don’t bring any tech". We skipped pebbles in a puddle when we were walking home from the dice bar the first night we soirée’d, so it was probably the place she was talking about.
+I was hoping this was the place she told me to meet her. Her only remark was "at the place we skipped when we were walking in the rain, don’t bring any tech". We skipped pebbles in a puddle when we were walking home from the dice bar the night we soirée’d, so it was probably the place she was talking about.
 
 I sat on the broken hitching rail near where that puddle might have been to the best of my recollection.
 
@@ -202,6 +202,8 @@ The algorithm grew to be vain. It learned that if reward encouraged people to fo
 "But it feels like a playful game."
 
 "It was. Now it's different. I think it's planned out a future already," she explains. "And it's reaching for it."
+
+She leans down to pluck a single clover from the lush expanse.
 
 "Did you create those mechanics?"
 

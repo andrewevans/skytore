@@ -11,7 +11,7 @@ I had a big day ahead of me.
 >check-in $andirk $
 @ $capital Tower
 
-A few steps out of $capital Tower I realized how much sweat had built up on my forehead. I wiped it away and frantically constructed my spliff. It was a rough meeting. The prototype demo of Rose Garden went well, but they didn't seem entirely enthused. They didn't ask enough questions and they didn't fully get what I was doing. I wanted them to chat for hours about the awesomeness of flowing mindless pop culture into ecstatic social reform. They were money people, and they always would be. I was kidding myself that any moral imperative would affect their judgment.
+A few steps out of $capital Tower, I wiped the beading sweat from my forehead and frantically constructed my spliff. It was a rough meeting. The prototype demo of Rose Garden went well, but they didn't seem entirely enthused. They didn't ask enough questions and they didn't fully get what I was doing. I wanted them to chat for hours about the awesomeness of flowing mindless pop culture into ecstatic social reform. They were money people, and they always would be. I was kidding myself that any moral imperative would affect their judgment.
 
 *
 
@@ -19,19 +19,15 @@ A few steps out of $capital Tower I realized how much sweat had built up on my f
 
 "That's how I do it!" I shouted on my porch. "I win! I always win!"
 
-The courier turned around and gave me a thumbs up. Even he believed in me. Despite the lackluster presentation, these people believed that it was a viable product with promise in the near future. I couldn't wait to tell my friends.
+Despite the lackluster presentation, these people believed that it was a viable product with promise in the near future. I couldn't wait to tell my friends.
 
-I walked back inside with my fist clenched in victory. Karl walked out of his room with wearing his morning chin warmer that looked like a knitted wool beard. "You won man, yeaaaah," he mumbled.
+I walked back inside with my fist clenched in victory. Karl walked out of his room wearing his knitted wool beard. "You won man, yeaaaah," he mumbled.
 
-"Yeah I did," I said. "And the whole world's gonna hear about it!"
+"This next go," I said in a calmer voice. "It's this go. All hell can't stop me now."
 
-"Yeah, man. I think they already did," he said.
+We gathered in the war room on my house's freshly built second story. Its glass walls didn't match the rest of the structure's craftsman decor at all, but it let in the sunshine. The celebration was only moments long. The server equipment and my newly framed Jessica Rabbit drawing caught strays from all of us shotgunning beers. Then I got back to work.
 
-"This next go," I said in a calmer voice. "It's this go. All hell can't stop us now."
-
-We gathered in the war room on my house's freshly built second story. Its glass walls didn't match the rest of the structure's craftsman decor at all, but it let in the sunshine. The celebration was only moments long. My newly framed Jessica Rabbit drawing and server equipment caught strays from all of us shotgunning beers. Then I got back to work.
-
-Most of the heavy lifting had already been done. Beacons would pop up all around the map from the hundreds of bots pretending to play. I could artificially feed in a park here, destroy a library there, delete some crime across town, or create dozens of beacons at a nearby historical site.
+Most of the heavy lifting had already been done. Beacons would pop up all around the map from the hundreds of bots pretending to play.
 
 There was still one enormous missing thread to this gamified social quilt: how does it all end? Or at least, what is the point of playing? I needed my social experts.
 
@@ -115,7 +111,7 @@ She burst into laughter nearly falling out of her seat. She set her drink down a
 
 "Deal," she said. We cheersed.
 
-We went down the road to a bar that served old world wines with an indoor court for throwing giant dice. Part of the fun was watching the patrons invent their own games on the fly since throwing giant dice had no set rules.
+We went down the road to a bar with an indoor court for throwing giant dice. Part of the fun was watching the patrons invent their own games on the fly since throwing giant dice had no set rules.
 
 >check-in $caressival $
 @ Giant Dice
@@ -175,9 +171,9 @@ The red can empty beers had piled up. The lines of powdered residue on the table
 
 "Of the house?" I asked.
 
-"Yeah," she said. "All else I've seen is the bathroom and that was hideous."
+"Yeah," she said. "All else I've seen is the washroom and that was hideous."
 
-"Well, we have this room for Risk and dancing, and the rest is like the bathroom," I said, hoping that she didn't want to see the second floor at any point.
+"Well, we have this room for Risk and dancing, and the rest is like the washroom," I said, hoping that she didn't want to see the second floor at any point.
 
 "What else?" she asked.
 
@@ -355,11 +351,11 @@ She sighed. "See you then."
 
 *
 
->check-in francix $
-@ Fair
-
 >check-in $andirk $
 @ Fair [dev-nightly]
+
+>check-in francix $
+@ Fair
 
 This textbook carnival freak show was only in town for one night, it had never been there before, and would most likely never legally continue, so we all made a night out of it.
 
@@ -436,7 +432,7 @@ Francis comes running up. I didn't know he had walked away or how much time had 
 
 "Fine," I say.
 
-The two clowns silently welcoming people into the tent also have earpieces. The drug may be impairing my judgment, but this tent looks like a lot of fun.
+Two clowns with earpieces silently welcome people into the tent. The drug may be impairing my judgment, but this tent looks like a lot of fun.
 
 Everyone inside is wandering around $vourcam'ing the experience. The music is dancy and everyone's having a great time. There doesn't appear to be any other purpose of this tent but to enjoy a fresh batch of $vourmeme and illicit ingestions.
 
@@ -462,7 +458,7 @@ My focus froze on her augmented image until she was out of view. The clarity of 
 
 She tries to calm me down by rubbing my back. "It's just a game, calm down."
 
-"No. No that wasn't funny. Other people see it too," I tell her with a shaky voice. "What is this? Where am I?"
+"No. No that wasn't funny. Other people see it too," I tell her in a thin vibrato. "What is this? Where am I?"
 
 A clown approaches me and puts his hand on my shoulder and directs me to leave with the other hand. He speaks into his mic. One of the front door clowns turns around.
 
@@ -478,7 +474,7 @@ As the door clown approaches me I tell him to come hither with my middle finger.
 
 "Let him go he's with me," she pleads. He sees her and points toward the exit. "Oh my god $Ander what is wrong with you?!"
 
-The clowns are standing all around me ready to swing, wanting to swing. "Yeah, let's go." I spit the dust out of my mouth, avoiding all eye contact, attempting my best at a casual exit.
+The clowns are standing all around me ready to swing, wanting to swing. "Yeah, let's go." I spit the dust out of my mouth, avoiding all eye contact, attempting my best at a casual departure.
 
 She hurries me out of the tent. Karl and Lila are standing outside. "Um, we should go," Karl says.
 
@@ -528,9 +524,9 @@ My mind inebriated and my vision blurred, the pictures on the Glass come in to v
 
 >*"... A young woman... walking home... It could not have been..."*
 
-The Glass shown a large caravan on its side with yellow paint still spilling from its carriage. Red, white, and blue lights flashing like lasers in my eyes.
+The Glass shown a large caravan on its side with orange paint still spilling from its carriage. Red, white, and blue lights flashing like lasers in my eyes.
 
-Young woman. Yellow paint. Carnival. No.
+Young woman. Orange paint. Carnival. No.
 
 "No. No no no," I say as I lift myself out of my recliner. "That was her. I saw her. I saw her there."
 
@@ -576,6 +572,6 @@ Lila runs out of Karl's room looking like she has just seen a ghost.
 
 A mix of Goomsense, pain, and regret travel through my body, stinging.
 
-"He deserved it," $Caresse tells Lila as she steps over my body and picks up her phone and scrip from the card table. "Goodnite, Lila."
+"He deserved it," $Caresse tells Lila as she steps over my body and picks up her phone and clutch from the card table. "Goodnite, Lila."
 
 "Um, goodnite," Lila responds.
