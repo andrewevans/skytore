@@ -1,0 +1,769 @@
+<style>
+    #all {
+        position: absolute;
+        left: -180px;
+    }
+
+    *, *::before, *::after {
+        padding: 0;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: #121212;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        perspective: 800px;
+        overflow: hidden;
+    }
+
+    body * {
+        transform-style: preserve-3d;
+    }
+
+    .scene {
+        position: relative;
+        transform: rotateX(-30deg) rotateY(-60deg);
+        font-size: 60px;
+        animation: sceneRotate 60s infinite linear;
+    }
+
+    @keyframes sceneRotate {
+        from {
+            transform: rotateX(-30deg) rotateY(0deg);
+        }
+        to {
+            transform: rotateX(-30deg) rotateY(360deg);
+        }
+    }
+
+    .column {
+        position: absolute;
+        transform: rotateY(var(--ry)) translateX(2.8em);
+    }
+
+    .column:nth-child(1) {
+        --ry: 0deg;
+    }
+
+    .column:nth-child(1) .box {
+        animation: boxRotate0 12s var(--delay) infinite ease-in-out, boxTop0 12s var(--delay) infinite step-end, boxTranslate 12s var(--delay) infinite linear;
+    }
+
+    @keyframes boxRotate0 {
+        0%, 31.2% {
+            rotate: 0.25turn;
+        }
+        38.12%, 40.16%, 42.32%, 45.78%, 48% {
+            rotate: -0.25turn;
+            animation-timing-function: step-end;
+        }
+        38.12%, 40.16%, 42.32%, 45.78%, 48% {
+            rotate: 0turn;
+        }
+        54.84%, 100% {
+            rotate: -0.5turn;
+        }
+    }
+
+    @keyframes boxTop0 {
+        0%, 31.2% {
+            top: 0;
+        }
+        38.12% {
+            top: -1em;
+        }
+        40.16% {
+            top: -2em;
+        }
+        42.32% {
+            top: -3em;
+        }
+        45.78% {
+            top: -4em;
+        }
+        48% {
+            top: -5em;
+        }
+    }
+
+    .column:nth-child(2) {
+        --ry: 30deg;
+    }
+
+    .column:nth-child(2) .box {
+        animation: boxRotate1 12s var(--delay) infinite ease-in-out, boxTop1 12s var(--delay) infinite step-end, boxTranslate 12s var(--delay) infinite linear;
+    }
+
+    @keyframes boxRotate1 {
+        0%, 32.4% {
+            rotate: 0.25turn;
+        }
+        36.72%, 40.04%, 43.24%, 45.68%, 49.5% {
+            rotate: -0.25turn;
+            animation-timing-function: step-end;
+        }
+        36.72%, 40.04%, 43.24%, 45.68%, 49.5% {
+            rotate: 0turn;
+        }
+        54.86%, 100% {
+            rotate: -0.5turn;
+        }
+    }
+
+    @keyframes boxTop1 {
+        0%, 32.4% {
+            top: 0;
+        }
+        36.72% {
+            top: -1em;
+        }
+        40.04% {
+            top: -2em;
+        }
+        43.24% {
+            top: -3em;
+        }
+        45.68% {
+            top: -4em;
+        }
+        49.5% {
+            top: -5em;
+        }
+    }
+
+    .column:nth-child(3) {
+        --ry: 60deg;
+    }
+
+    .column:nth-child(3) .box {
+        animation: boxRotate2 12s var(--delay) infinite ease-in-out, boxTop2 12s var(--delay) infinite step-end, boxTranslate 12s var(--delay) infinite linear;
+    }
+
+    @keyframes boxRotate2 {
+        0%, 32.4% {
+            rotate: 0.25turn;
+        }
+        37.4%, 41.3%, 44.02%, 46.28%, 48.48% {
+            rotate: -0.25turn;
+            animation-timing-function: step-end;
+        }
+        37.4%, 41.3%, 44.02%, 46.28%, 48.48% {
+            rotate: 0turn;
+        }
+        54.44%, 100% {
+            rotate: -0.5turn;
+        }
+    }
+
+    @keyframes boxTop2 {
+        0%, 32.4% {
+            top: 0;
+        }
+        37.4% {
+            top: -1em;
+        }
+        41.3% {
+            top: -2em;
+        }
+        44.02% {
+            top: -3em;
+        }
+        46.28% {
+            top: -4em;
+        }
+        48.48% {
+            top: -5em;
+        }
+    }
+
+    .column:nth-child(4) {
+        --ry: 90deg;
+    }
+
+    .column:nth-child(4) .box {
+        animation: boxRotate3 12s var(--delay) infinite ease-in-out, boxTop3 12s var(--delay) infinite step-end, boxTranslate 12s var(--delay) infinite linear;
+    }
+
+    @keyframes boxRotate3 {
+        0%, 5.6% {
+            rotate: 0.25turn;
+        }
+        10.72%, 12.92%, 16.68%, 20.1%, 22.76% {
+            rotate: -0.25turn;
+            animation-timing-function: step-end;
+        }
+        10.72%, 12.92%, 16.68%, 20.1%, 22.76% {
+            rotate: 0turn;
+        }
+        28.88%, 100% {
+            rotate: -0.5turn;
+        }
+    }
+
+    @keyframes boxTop3 {
+        0%, 5.6% {
+            top: 0;
+        }
+        10.72% {
+            top: -1em;
+        }
+        12.92% {
+            top: -2em;
+        }
+        16.68% {
+            top: -3em;
+        }
+        20.1% {
+            top: -4em;
+        }
+        22.76% {
+            top: -5em;
+        }
+    }
+
+    .column:nth-child(5) {
+        --ry: 120deg;
+    }
+
+    .column:nth-child(5) .box {
+        animation: boxRotate4 12s var(--delay) infinite ease-in-out, boxTop4 12s var(--delay) infinite step-end, boxTranslate 12s var(--delay) infinite linear;
+    }
+
+    @keyframes boxRotate4 {
+        0%, 39.6% {
+            rotate: 0.25turn;
+        }
+        44.72%, 47.04%, 49.46%, 52.8%, 55.76% {
+            rotate: -0.25turn;
+            animation-timing-function: step-end;
+        }
+        44.72%, 47.04%, 49.46%, 52.8%, 55.76% {
+            rotate: 0turn;
+        }
+        61%, 100% {
+            rotate: -0.5turn;
+        }
+    }
+
+    @keyframes boxTop4 {
+        0%, 39.6% {
+            top: 0;
+        }
+        44.72% {
+            top: -1em;
+        }
+        47.04% {
+            top: -2em;
+        }
+        49.46% {
+            top: -3em;
+        }
+        52.8% {
+            top: -4em;
+        }
+        55.76% {
+            top: -5em;
+        }
+    }
+
+    .column:nth-child(6) {
+        --ry: 150deg;
+    }
+
+    .column:nth-child(6) .box {
+        animation: boxRotate5 12s var(--delay) infinite ease-in-out, boxTop5 12s var(--delay) infinite step-end, boxTranslate 12s var(--delay) infinite linear;
+    }
+
+    @keyframes boxRotate5 {
+        0%, 5.2% {
+            rotate: 0.25turn;
+        }
+        10.08%, 12.7%, 15.1%, 18.84%, 21.58% {
+            rotate: -0.25turn;
+            animation-timing-function: step-end;
+        }
+        10.08%, 12.7%, 15.1%, 18.84%, 21.58% {
+            rotate: 0turn;
+        }
+        28.5%, 100% {
+            rotate: -0.5turn;
+        }
+    }
+
+    @keyframes boxTop5 {
+        0%, 5.2% {
+            top: 0;
+        }
+        10.08% {
+            top: -1em;
+        }
+        12.7% {
+            top: -2em;
+        }
+        15.1% {
+            top: -3em;
+        }
+        18.84% {
+            top: -4em;
+        }
+        21.58% {
+            top: -5em;
+        }
+    }
+
+    .column:nth-child(7) {
+        --ry: 180deg;
+    }
+
+    .column:nth-child(7) .box {
+        animation: boxRotate6 12s var(--delay) infinite ease-in-out, boxTop6 12s var(--delay) infinite step-end, boxTranslate 12s var(--delay) infinite linear;
+    }
+
+    @keyframes boxRotate6 {
+        0%, 11.2% {
+            rotate: 0.25turn;
+        }
+        15.56%, 19.5%, 21.74%, 24.82%, 28.72% {
+            rotate: -0.25turn;
+            animation-timing-function: step-end;
+        }
+        15.56%, 19.5%, 21.74%, 24.82%, 28.72% {
+            rotate: 0turn;
+        }
+        33.88%, 100% {
+            rotate: -0.5turn;
+        }
+    }
+
+    @keyframes boxTop6 {
+        0%, 11.2% {
+            top: 0;
+        }
+        15.56% {
+            top: -1em;
+        }
+        19.5% {
+            top: -2em;
+        }
+        21.74% {
+            top: -3em;
+        }
+        24.82% {
+            top: -4em;
+        }
+        28.72% {
+            top: -5em;
+        }
+    }
+
+    .column:nth-child(8) {
+        --ry: 210deg;
+    }
+
+    .column:nth-child(8) .box {
+        animation: boxRotate7 12s var(--delay) infinite ease-in-out, boxTop7 12s var(--delay) infinite step-end, boxTranslate 12s var(--delay) infinite linear;
+    }
+
+    @keyframes boxRotate7 {
+        0%, 33.2% {
+            rotate: 0.25turn;
+        }
+        40.68%, 43.62%, 46.36%, 48.96%, 52.18% {
+            rotate: -0.25turn;
+            animation-timing-function: step-end;
+        }
+        40.68%, 43.62%, 46.36%, 48.96%, 52.18% {
+            rotate: 0turn;
+        }
+        56.26%, 100% {
+            rotate: -0.5turn;
+        }
+    }
+
+    @keyframes boxTop7 {
+        0%, 33.2% {
+            top: 0;
+        }
+        40.68% {
+            top: -1em;
+        }
+        43.62% {
+            top: -2em;
+        }
+        46.36% {
+            top: -3em;
+        }
+        48.96% {
+            top: -4em;
+        }
+        52.18% {
+            top: -5em;
+        }
+    }
+
+    .column:nth-child(9) {
+        --ry: 240deg;
+    }
+
+    .column:nth-child(9) .box {
+        animation: boxRotate8 12s var(--delay) infinite ease-in-out, boxTop8 12s var(--delay) infinite step-end, boxTranslate 12s var(--delay) infinite linear;
+    }
+
+    @keyframes boxRotate8 {
+        0%, 31.6% {
+            rotate: 0.25turn;
+        }
+        37.6%, 41.36%, 44.62%, 48.04%, 51.58% {
+            rotate: -0.25turn;
+            animation-timing-function: step-end;
+        }
+        37.6%, 41.36%, 44.62%, 48.04%, 51.58% {
+            rotate: 0turn;
+        }
+        57.62%, 100% {
+            rotate: -0.5turn;
+        }
+    }
+
+    @keyframes boxTop8 {
+        0%, 31.6% {
+            top: 0;
+        }
+        37.6% {
+            top: -1em;
+        }
+        41.36% {
+            top: -2em;
+        }
+        44.62% {
+            top: -3em;
+        }
+        48.04% {
+            top: -4em;
+        }
+        51.58% {
+            top: -5em;
+        }
+    }
+
+    .column:nth-child(10) {
+        --ry: 270deg;
+    }
+
+    .column:nth-child(10) .box {
+        animation: boxRotate9 12s var(--delay) infinite ease-in-out, boxTop9 12s var(--delay) infinite step-end, boxTranslate 12s var(--delay) infinite linear;
+    }
+
+    @keyframes boxRotate9 {
+        0%, 12.4% {
+            rotate: 0.25turn;
+        }
+        17.68%, 20.52%, 23.66%, 25.74%, 28.48% {
+            rotate: -0.25turn;
+            animation-timing-function: step-end;
+        }
+        17.68%, 20.52%, 23.66%, 25.74%, 28.48% {
+            rotate: 0turn;
+        }
+        35.16%, 100% {
+            rotate: -0.5turn;
+        }
+    }
+
+    @keyframes boxTop9 {
+        0%, 12.4% {
+            top: 0;
+        }
+        17.68% {
+            top: -1em;
+        }
+        20.52% {
+            top: -2em;
+        }
+        23.66% {
+            top: -3em;
+        }
+        25.74% {
+            top: -4em;
+        }
+        28.48% {
+            top: -5em;
+        }
+    }
+
+    .column:nth-child(11) {
+        --ry: 300deg;
+    }
+
+    .column:nth-child(11) .box {
+        animation: boxRotate10 12s var(--delay) infinite ease-in-out, boxTop10 12s var(--delay) infinite step-end, boxTranslate 12s var(--delay) infinite linear;
+    }
+
+    @keyframes boxRotate10 {
+        0%, 23.2% {
+            rotate: 0.25turn;
+        }
+        29.12%, 32.36%, 36.26%, 38.48%, 41.08% {
+            rotate: -0.25turn;
+            animation-timing-function: step-end;
+        }
+        29.12%, 32.36%, 36.26%, 38.48%, 41.08% {
+            rotate: 0turn;
+        }
+        47.28%, 100% {
+            rotate: -0.5turn;
+        }
+    }
+
+    @keyframes boxTop10 {
+        0%, 23.2% {
+            top: 0;
+        }
+        29.12% {
+            top: -1em;
+        }
+        32.36% {
+            top: -2em;
+        }
+        36.26% {
+            top: -3em;
+        }
+        38.48% {
+            top: -4em;
+        }
+        41.08% {
+            top: -5em;
+        }
+    }
+
+    .column:nth-child(12) {
+        --ry: 330deg;
+    }
+
+    .column:nth-child(12) .box {
+        animation: boxRotate11 12s var(--delay) infinite ease-in-out, boxTop11 12s var(--delay) infinite step-end, boxTranslate 12s var(--delay) infinite linear;
+    }
+
+    @keyframes boxRotate11 {
+        0%, 7.6% {
+            rotate: 0.25turn;
+        }
+        13.92%, 17.52%, 21.24%, 23.86%, 27.54% {
+            rotate: -0.25turn;
+            animation-timing-function: step-end;
+        }
+        13.92%, 17.52%, 21.24%, 23.86%, 27.54% {
+            rotate: 0turn;
+        }
+        35.14%, 100% {
+            rotate: -0.5turn;
+        }
+    }
+
+    @keyframes boxTop11 {
+        0%, 7.6% {
+            top: 0;
+        }
+        13.92% {
+            top: -1em;
+        }
+        17.52% {
+            top: -2em;
+        }
+        21.24% {
+            top: -3em;
+        }
+        23.86% {
+            top: -4em;
+        }
+        27.54% {
+            top: -5em;
+        }
+    }
+
+    .box {
+        position: absolute;
+        width: 1em;
+        height: 1em;
+        transform-origin: top left;
+    }
+
+    .box:nth-child(1) {
+        --delay: 0s;
+    }
+
+    .box:nth-child(2) {
+        --delay: -2s;
+    }
+
+    .box:nth-child(3) {
+        --delay: -4s;
+    }
+
+    .box:nth-child(4) {
+        --delay: -6s;
+    }
+
+    .box:nth-child(5) {
+        --delay: -8s;
+    }
+
+    .box:nth-child(6) {
+        --delay: -10s;
+    }
+
+    @keyframes boxTranslate {
+        from {
+            translate: 0 1em;
+        }
+        to {
+            translate: 0 7em;
+        }
+    }
+
+    .box i {
+        --gap: 0.05em;
+        position: absolute;
+        inset: var(--gap);
+        background-color: #0004;
+        border: 2px #d3d3d3 solid;
+        box-shadow: 0 0 0.5em #d3d3d3 inset;
+    }
+
+    .box.box-red i {
+        background-color: #880808;
+        border: 2px #121212 solid;
+        box-shadow: 0 0 0.5em #121212 inset;
+    }
+
+    .box i:nth-child(1) {
+        transform: translateZ(calc(0.5em - var(--gap)));
+    }
+
+    .box i:nth-child(2) {
+        transform: rotateY(90deg) translateZ(calc(0.5em - var(--gap)));
+    }
+
+    .box i:nth-child(3) {
+        transform: rotateY(180deg) translateZ(calc(0.5em - var(--gap)));
+    }
+
+    .box i:nth-child(4) {
+        transform: rotateY(270deg) translateZ(calc(0.5em - var(--gap)));
+    }
+
+    .box i:nth-child(5) {
+        transform: rotateX(270deg) translateZ(calc(0.5em - var(--gap)));
+    }
+
+    .box i:nth-child(6) {
+        transform: rotateX(90deg) translateZ(calc(0.5em - var(--gap)));
+    }
+
+    .scene {
+        transform: rotate(90deg) !important;
+        margin-left: 250px;
+    }
+</style>
+
+<div class="scene">
+  <div class="column">
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="column">
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="column column-red">
+    <div class="box box-red"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="column">
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="column">
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="column">
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="column">
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="column">
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="column">
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="column">
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="column">
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+  <div class="column">
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</div>
